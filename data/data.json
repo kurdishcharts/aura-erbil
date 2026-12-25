@@ -561778,6 +561778,564 @@
     }
   },
   {
+    "id": "9c8b21e468e4c409",
+    "url": "https://www.rudaw.net/english/categories/middleeast/1080778/kata-ib-hezbollah-claims-responsibility-for-attack-in-kuwait",
+    "title": "Kata’ib Hezbollah claims responsibility for attack in Kuwait",
+    "title_en": "Kata’ib Hezbollah claims responsibility for attack in Kuwait",
+    "summary": "ERBIL, Kurdistan Region - Iran-backed Iraqi armed group Kata’ib Hezbollah on Friday claimed responsibility for the previous day’s attack in Kuwait, saying it targeted a US military base in retaliation for a recent “American” strike on Iraq. The claim came hours after Kuwait condemned Iraqi militias for launching drone attacks against its territory.  “Our fighters carried out an operation yesterday targeting the American base in Kuwait, using appropriate weapons, in response to the recent America",
+    "source": "rudaw-english",
+    "category": "security",
+    "sentiment": "negative",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "f72c92f4fb08d1d1",
+    "url": "https://www.rudaw.net/english/categories/interview/1080777/zaidi-eyes-300-billion-in-oil-investments",
+    "title": "Zaidi eyes $300 billion in oil investments",
+    "title_en": "Zaidi eyes $300 billion in oil investments",
+    "summary": "ERBIL, Kurdistan Region - Iraqi Prime Minister Ali al-Zaidi told Rudaw in an interview that foreign investment in Iraq’s oil sector is expected to reach $300 billion, identifying weapons outside state control as a major obstacle to attracting foreign investors.  “Iraq has vast investment opportunities. We may have shortcomings in advertising them. At the same time, what has affected investment in Iraq is the security situation and weapons outside the control of the state,” Zaidi told Rudaw’s Bes",
+    "source": "rudaw-english",
+    "category": "general",
+    "sentiment": "positive",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "b12fa1c69e3224d9",
+    "url": "https://www.rudaw.net/sorani/categories/world/1879858/%D8%AA%D8%B1%DB%95%D9%85%D9%BE-%DA%A9%D8%B1%DB%8C%D8%B3%D9%85%D8%B3-%D9%84%DB%95-%D9%87%DB%95%D9%85%D9%88%D9%88%D8%A7%D9%86-%D9%BE%DB%8C%D8%B1%DB%86%D8%B2-%D9%86%DB%95%D8%A8%DB%8E%D8%AA",
+    "title": "ترەمپ: کریسمس لە هەمووان پیرۆز نەبێت",
+    "title_en": "ترەمپ: کریسمس لە هەمووان پیرۆز نەبێت",
+    "summary": " رووداو دیجیتاڵ  دۆناڵد ترەمپ، سەرۆکی ئەمریکا، لە پەیامێکی کریسمسدا پیرۆزبایی لە هەمووان کرد، جگە لەوانەی بە بێهۆکار دزی دەکەن و خەڵکی بێتاوان دەکوژن کە بە گوتەی خۆی \"مێشکیان تێکچووە و نەخۆشن\".  ترەمپ گوتی، وڵاتەکەی باشترین ئاماری تاوانی لە مێژوویدا تۆمار کردووە، بەتایبەت لە رووی کوشتنەوە کە گەیشتووەتە نزمترین ئاستی لە ساڵی 1900ـەوە، واتە بۆ ماوەی 126 ساڵ.  سەرۆکی ئەمریکا رەخنەی لە ویلایەتە دیموکراتەکان گرت و ئاماژەی بەوە دا، لە \"میترۆکانی نیویۆرک، شەقامە پڕ لە تاوانەکانی شیکاگۆ و دۆخی کۆچبەرانی",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "65bd21d7d98a6735",
+    "url": "https://www.rudaw.net/sorani/categories/iraq/1879829/%D8%B9%DB%95%D9%84%DB%8C-%D8%B2%DB%95%DB%8C%D8%AF%DB%8C-%D9%BE%DB%8E%D9%88%DB%8C%D8%B3%D8%AA%D9%85%D8%A7%D9%86-%D8%A8%DB%95-%D8%A6%DB%95%D8%B2%D9%85%D9%88%D9%88%D9%86%DB%8C-%D8%B3%DB%95%D8%B1%DB%86%DA%A9-%D8%A8%D8%A7%D8%B1%D8%B2%D8%A7%D9%86%DB%8C%DB%8C%DB%95-%D9%88-%D8%A6%DB%95%D9%88%DB%95%DB%8C-%D9%84%DB%95%DA%AF%DB%95%DA%B5-%D9%87%DB%95%D8%B1%DB%8E%D9%85%DB%8C-%DA%A9%D9%88%D8%B1%D8%AF%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%DB%95%D9%85%D8%A7%D9%86%DB%95",
+    "title": "عەلی زەیدی: پێویستمان بە ئەزموونی سەرۆک بارزانییە و ئەوەی لەگەڵ هەرێمی کوردستان هەمانە ناکۆکی نییە، جیاوازیی بۆچوونە",
+    "title_en": "عەلی زەیدی: پێویستمان بە ئەزموونی سەرۆک بارزانییە و ئەوەی لەگەڵ هەرێمی کوردستان هەمانە ناکۆکی نییە، جیاوازیی بۆچوونە",
+    "summary": " رووداو دیجیتاڵ  عەلی زەیدی، سەرۆکوەزیرانی عێراق رایدەگەیێنێت، ئەو قەیرانەی ئێستا لەنێوان هەرێمی کوردستان و حکومەتی فیدراڵیی عێراق دا هەیە \"من پێی ناڵێم ناکۆکی، دەتوانین بڵێین جیاوازیی بۆچوون\".  سەرۆکوەزیرانی عێراق لە بەرنامەی (بێستوون تۆک) دا قسەی کرد و، سەبارەت بە پێگەی سەرۆک مەسعود بارزانی لە پرۆسەی سیاسیدا لە عێراق گوتی \"لەم شوێنەوە سڵاو ئاراستەی جەنابی سەرۆک مەسعود بارزانی دەکەم. جەنابی مەسعود بارزانی هێمایەکی سیاسییە و، پرۆسەی سیاسی پێویستیی بە ئەزموونی ئەو هەیە لە قۆناخی داهاتوودا\".  (بێس",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "df7f58cff89369a4",
+    "url": "https://www.rudaw.net/sorani/categories/kurdistan/1879862",
+    "title": "پاسەوانی سنووری عێراق: ژمارەیەک بیانیمان لە سنووری سلێمانی دەستگیرکردن",
+    "title_en": "پاسەوانی سنووری عێراق: ژمارەیەک بیانیمان لە سنووری سلێمانی دەستگیرکردن",
+    "summary": "رووداو دیجیتاڵ  فەرماندەیی هێزەکانی پاسەوانی سنووری عێراق رایگەیاند، ژمارەیەک کەسی بیانیان دەستگیکردووە، کە هەوڵیان داوە بە شێوەیەکی نایاسایی لە سنووری پارێزگای سلێمانییەوە بپەڕنەوە.  رۆژی هەینی 25ـی 2026، فەرماندەیی هێزەکانی پاسەوانی سنووری عێراق رایگەیاند: \"مەفرەزەکانی لیوای سێ و لیوای 21ـی سنوور لە چوارچێوەی پێکهاتەکانی فەرماندەیی سنووری ناوچەی یەک و لە چەند ئۆپەراسیۆنێکی جیاوازدا، توانییان ژمارەیەک کەسی خاوەن وڵاتینامەی ئاسیایی دەستگیر بکەن.\"  بەگوێرەی فەرماندەیی هێزەکانی سنووری عێراق، ئەو ک",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "6eaa3106ea57652c",
+    "url": "https://www.rudaw.net/sorani/categories/kurdistan/1879861",
+    "title": "پۆلیسی کەرکووک هەوڵی سووتاندنی ئاڵای عێراق رەتدەکاتەوە و دەڵێت ڤیدیۆکە کۆنە",
+    "title_en": "پۆلیسی کەرکووک هەوڵی سووتاندنی ئاڵای عێراق رەتدەکاتەوە و دەڵێت ڤیدیۆکە کۆنە",
+    "summary": "رووداو دیجیتاڵ  فەرماندەیی پۆلیسی پارێزگای کەرکووک ئەو هەواڵانە رەتدەکاتەوە، باس لە هەوڵی دوو گەنج دەکەن بۆ سووتاندنی ئاڵای عێراق لە ناوچەی دەروازە و دەڵێت، ئەو گرتە ڤیدیۆییەی بڵاوکراوەتەوە کۆنە.  هەینی 25ـی کانوونی یەکەمی 2026، فەرماندەیی پۆلیسی پارێزگای کەرکووک لە راگەیێندراوێکدا رایگەیاند: \"ئەو هەواڵانە رەتدەکەینەوە کە لە هەندێک تۆڕی کۆمەڵایەتیدا لەبارەی هەوڵی دوو گەنج بۆ سووتاندنی ئاڵای عێراق لە ناوچەی دەروازە بڵاوکراونەتەوە و بۆ رای گشتی دووپاتی دەکەینەوە، گرتە ڤیدیۆییەکە کۆنە.\"  فەرماندەیی",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "8925d6869558db00",
+    "url": "https://www.rudaw.net/sorani/categories/localnews/1879860",
+    "title": "لە زاخۆ هاونیشتمانییەک بەهۆی تەقینەوەی تانکییەک گیانی لە دەست دا",
+    "title_en": "لە زاخۆ هاونیشتمانییەک بەهۆی تەقینەوەی تانکییەک گیانی لە دەست دا",
+    "summary": " رووداو دیجیتاڵ  هاونیشتمانییەک لە زاخۆ بەهۆی تەقینەوەی تانکییەکی بچووکی گازوایلەوە گیانی لەدەستدا. گوتەبێژی پۆلیسی زاخۆ دەڵێ، لە کاتی لەحیمکردندا تانکییەکە گڕی گرتووە.  ئەمڕۆ هەینی 25ی کانوونی یەکەمی 2026، ئەحمەد رەمەزان، گوتەبێژی پۆلیسی زاخۆ بە رووداوی راگەیاند: تانکییەکی بچووکی گازوایل لەسەر رێگەی نێودەوڵەتی ئیبراهیم خەلیل تەقیوەتەوە و بەهۆیەوە هاونیشتمانییەک گیانی لە دەستداوە.  ئەو کەسەی گیانی لە دەستداوە ناوی عەبدولجەبار فازڵە و تەمەنی 27 ساڵە.  ئەحمەد رەمەزان گوتی، ئەو هاونیشتمانییە ئاسنگە",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "0ccf411628552c2d",
+    "url": "https://www.rudaw.net/sorani/categories/kurdistan/1879859",
+    "title": "سبەی لە باخچە و قوتابخانە سەرەتاییەکانی ورمێ، ساینقەڵا و ماکۆ خوێندن ئۆنلاین دەبێت",
+    "title_en": "سبەی لە باخچە و قوتابخانە سەرەتاییەکانی ورمێ، ساینقەڵا و ماکۆ خوێندن ئۆنلاین دەبێت",
+    "summary": " رووداو دیجیتاڵ  بەهۆی بەرزبوونەوەی پێوەرەکانی پیسبوونی هەواوە، بڕیاردرا سبەی شەممە دەوامی سەرجەم باخچەکانی منداڵان و قوتابخانە سەرەتاییەکانی ورمێ، ساینقەڵا و ماکۆ بەشێوەی ئۆنلاین بێت.  ئەمڕۆ هەینی، 25ـی کانوونی یەکەمی 2026، بە بڕیاری لیژنەی باری نائاسایی پیسبوونی هەوای پارێزگای ورمێ، بەهۆی بەرزبوونەوەی پێوەرەکانی پیسبوونی هەواوە، چالاکیی و خوێندن لە سەرجەم باخچەکانی منداڵان و قوتابخانە سەرەتاییەکانی شاری ورمێ سبەی شەممە 26-12-2026، لە هەردوو دەوامی بەیانی و دوانیوەڕۆدا بەشێوەی ئۆنلاین دەبێت.  ه",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "f5bf0cbd4f6227be",
+    "url": "https://www.rudaw.net/sorani/categories/world/1879858",
+    "title": "ترەمپ: کریسمس لە هەمووان پیرۆز نەبێت",
+    "title_en": "ترەمپ: کریسمس لە هەمووان پیرۆز نەبێت",
+    "summary": " رووداو دیجیتاڵ  دۆناڵد ترەمپ، سەرۆکی ئەمریکا، لە پەیامێکی کریسمسدا پیرۆزبایی لە هەمووان کرد، جگە لەوانەی بە بێهۆکار دزی دەکەن و خەڵکی بێتاوان دەکوژن کە بە گوتەی خۆی \"مێشکیان تێکچووە و نەخۆشن\".  ترەمپ گوتی، وڵاتەکەی باشترین ئاماری تاوانی لە مێژوویدا تۆمار کردووە، بەتایبەت لە رووی کوشتنەوە کە گەیشتووەتە نزمترین ئاستی لە ساڵی 1900ـەوە، واتە بۆ ماوەی 126 ساڵ.  سەرۆکی ئەمریکا رەخنەی لە ویلایەتە دیموکراتەکان گرت و ئاماژەی بەوە دا، لە \"میترۆکانی نیویۆرک، شەقامە پڕ لە تاوانەکانی شیکاگۆ و دۆخی کۆچبەرانی",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "463c848cba98c30f",
+    "url": "https://www.rudaw.net/sorani/categories/world/1879857",
+    "title": "سەرۆکی فینلاند: ئەو تەنەی خستمانە خوارەوە بە ئەگەرێکی زۆرەوە مووشەکێکی رووسی بووە",
+    "title_en": "سەرۆکی فینلاند: ئەو تەنەی خستمانە خوارەوە بە ئەگەرێکی زۆرەوە مووشەکێکی رووسی بووە",
+    "summary": " رووداو دیجیتاڵ  ئەلێکساندەر ستوب، سەرۆکی فینلاند رۆژی هەینی رایگەیاند، ئەو تەنەی سەرەتای ئەم هەفتەیە لەلایەن هێزی ئاسمانیی وڵاتەکەیەوە خرایە خوارەوە، بە ئەگەرێکی زۆرەوە مووشەکێکی رووسی بووە. ئەمەش شەپۆلێکی بەرفراوانی تووڕەیی بەرامبەر مۆسکۆ لێکەوتەوە.  ستوب لە کۆنگرەیەکی رۆژنامەڤانیدا رایگەیاند، رووداوەکەی رۆژی چوارشەممە 23ـی کانوونی یەکەم، کە تێیدا فڕۆکەیەکی جەنگی تەنێکی فڕیوی بێفڕۆکەوانی لە نێوەڕاستی فینلاند خستە خوارەوە، پێناچێت کارێکی بەمەبەست بووبێت دژی وڵاتەکەی.  ئەو گوتی: \"ئەو تەنەی رۆژی ",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "2641e8734411bfd9",
+    "url": "https://www.rudaw.net/sorani/categories/middleeast/1879856",
+    "title": "ئێران هێزی دەریایی ئوسترالیای وەک رێکخراوێکی تیرۆریستی ناساند",
+    "title_en": "ئێران هێزی دەریایی ئوسترالیای وەک رێکخراوێکی تیرۆریستی ناساند",
+    "summary": " رووداو دیجیتاڵ  وەزارەتی دەرەوەی ئێران وەک کاردانەوەیەک بەرامبەر بڕیارەکەی ئوسترالیا دژی سوپای پاسداران، هێزی دەریایی ئەو وڵاتەی وەک رێکخراوێکی تیرۆریستی ناساند؛ هۆشداریش دەدات، سەرجەم لێکەوتەکانی بڕیارەکە دەکەوێتە ئەستۆی حکومەتی ئوسترالیا.  ئەمڕۆ هەینی 25ی کانوونی یەکەمی 2026، وەزارەتی دەرەوەی کۆماری ئیسلامیی ئێران راگەیێندراوێکی بڵاوکردەوە و تێیدا هاتووە، حکومەتی ئوسترالیا بە پێچەوانەی بنەما سەرەکییەکانی یاسای نێودەوڵەتی و لە درێژەی \"رێبازە دژەئێرانییەکەیدا\"، سوپای پاسدارانی وەک دامەزراوەیەکی",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "b9f4536d450c5635",
+    "url": "https://www.rudaw.net/sorani/categories/iraq/1879854",
+    "title": "کەتیبەکانی حیزبوڵڵای عێراق: هێرشمان کردە سەر هێزەکانی ئەمریکا کوێت",
+    "title_en": "کەتیبەکانی حیزبوڵڵای عێراق: هێرشمان کردە سەر هێزەکانی ئەمریکا کوێت",
+    "summary": "رووداو دیجیتاڵ  کەتیبەکانی حیزبوڵڵای عێراق، بەرپرسیارێتیی ئەو هێرشەی گرتە ئەستۆ کە گوایە شەوی پێنجشەممە کردوویانەتە سەر بنکەیەکی ئەمریکا لە کوێت و رایدەگەیێنێت، ئەو کارەیان وەک وەڵامێک بووە بۆ دوایین هێرشی ئەمریکا بۆ سەر عێراق.  رۆژی هەینی 25ـی کانوونی یەکەمی 2026، کەتیبەکانی حیزبوڵڵای عێراق لە راگەیێندراوێکدا بڵاویکردەوە: \"موجاهیدانمان دوێنێ ئۆپەراسیۆنێکیان کرد و تێیدا بنکەی ئەمریکایان لە کوێت بە چەکی گونجاو کردە ئامانج، ئەوەش وەک وەڵامێک بۆ دوایین دەستدرێژیی ئەمریکا بۆ سەر عێراق کە لەوێوە دەست",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "683452985a3a5aa7",
+    "url": "https://www.rudaw.net/sorani/categories/kurdistan/1879855/%D8%B1%DB%95%D9%87%D8%A7-%D8%B1%D9%88%D9%88%D9%87%D8%A7%DA%A4%DB%8C%D8%A6%DB%86%D8%BA%D9%84%D9%88-%D8%A8%DB%86-%D8%B1%D9%88%D9%88%D8%AF%D8%A7%D9%88-%D9%BE%D8%B4%D8%AA%DB%8C%D9%88%D8%A7%D9%86%DB%8C%DB%8C-%DA%A9%D9%88%D8%B1%D8%AF-%D8%A8%DB%86-%D9%BE%D8%B1%DB%86%D8%B3%DB%95%DB%8C-%D8%A6%D8%A7%D8%B4%D8%AA%DB%8C-%D8%A8%DB%86-65-%D8%AF%D8%A7%D8%A8%DB%95%D8%B2%DB%8C%D9%88%DB%95",
+    "title": "رەها رووهاڤیئۆغلو بۆ رووداو: پشتیوانیی کورد بۆ پرۆسەی ئاشتی بۆ 65% دابەزیوە",
+    "title_en": "رەها رووهاڤیئۆغلو بۆ رووداو: پشتیوانیی کورد بۆ پرۆسەی ئاشتی بۆ 65% دابەزیوە",
+    "summary": " رووداو دیجیتاڵ  بەڕێوەبەری سەنتەری لێکۆڵینەوەی کورد (KSC) رایگەیاند، هەرچەندە پشتیوانیی رای گشتیی کورد بۆ پرۆسەی ئاشتی و چارەسەری هێشتا بەرزە، بەڵام بەهۆی نەهاوێشتنی هەنگاوی کردەییەوە، هەستی متمانە لاواز بووە و رێژەکەی دابەزیوە.  رەها رووهاڤیئۆغلو، میوانی بوڵتەنی کاژێر 15:00ـی رووداو بوو لە ستۆدیۆی ئیستەنبووڵ و لەگەڵ راوین ستێرک، هەڵسەنگاندنی بۆ دوایین پێشهاتەکانی پرۆسەی چارەسەری کردو ئاماژەی بەوە کرد کە پشتیوانیی کورد بۆ پرۆسەکە بەراورد بە پار کەمی کردووە و گوتی: \"پێشتر لەنێو کۆمەڵگەی کوردیدا ",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "7a7b74631695f3f4",
+    "url": "https://www.rudaw.net/sorani/categories/kurdistan/1879853/%D9%84%DB%95-%D9%85%DB%8E%D8%B1%D8%AF%DB%8C%D9%86-%D8%A8%DB%95-%DA%86%DB%95%D9%82%DB%86-%D9%87%DB%8E%D8%B1%D8%B4-%DA%A9%D8%B1%D8%A7%DB%8C%DB%95-%D8%B3%DB%95%D8%B1-%D8%AF%D9%88%D9%88-%D8%AE%D9%88%D8%B4%DA%A9-%DB%8C%DB%95%DA%A9%DB%8E%DA%A9%DB%8C%D8%A7%D9%86-%DA%AF%DB%8C%D8%A7%D9%86%DB%8C-%D9%84%DB%95%D8%AF%DB%95%D8%B3%D8%AA-%D8%AF%D8%A7",
+    "title": "لە مێردین بە چەقۆ هێرش کرایە سەر دوو خوشک؛ یەکێکیان گیانی لەدەست دا",
+    "title_en": "لە مێردین بە چەقۆ هێرش کرایە سەر دوو خوشک؛ یەکێکیان گیانی لەدەست دا",
+    "summary": " رووداو دیجیتاڵ  لە شارۆچکەی ئارتوکلووی پارێزگای مێردینی باکووری کوردستان، شۆفێرێک دوای ئەوەی بە ئۆتۆمبێل خۆی بە ئۆتۆمبێلی دوو خوشکدا کێشا و رێگەی لێگرتن، بە چەقۆ هێرشی کردنە سەر؛ بەهۆیەوە خوشکێکی تەمەن 25 ساڵ گیانی لەدەستدا و خوشکە بچووکەکەشی بریندار بوو.  رووداوەکە دوانیوەڕۆی ئەمڕۆ هەینی، 25ـی کانوونی یەکەمی 2026، لە گەڕەکی یالمی سەر بە شارۆچکەی ئارتوکلوو روویدا.  بەگوێرەی زانیارییەکان، تۆمەتبارێک کە هێشتا ناسنامەکەی ئاشکرا نەکراوە، سەرەتا بە ئۆتۆمبێل خۆی بە ئۆتۆمبێلی ئەو دوو خوشکەدا کێشاوە، د",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "5b83aa6fa0c4c0e0",
+    "url": "https://www.rudaw.net/sorani/categories/kurdistan/1879852/%D9%84%DB%95-%D9%85%D9%87%D8%A7%D8%A8%D8%A7%D8%AF-%D8%B4%DB%95%D8%B4-%DA%A9%DB%95%D8%B3-%D8%A8%DB%95-%D8%B1%D9%88%D9%88%D8%AF%D8%A7%D9%88%DB%8C-%D9%87%D8%A7%D8%AA%D9%88%D9%88%DA%86%DB%86-%D8%A8%D8%B1%DB%8C%D9%86%D8%AF%D8%A7%D8%B1-%D8%A8%D9%88%D9%88%D9%86",
+    "title": "لە مهاباد شەش کەس بە رووداوی هاتووچۆ بریندار بوون",
+    "title_en": "لە مهاباد شەش کەس بە رووداوی هاتووچۆ بریندار بوون",
+    "summary": " رووداو دیجیتاڵ  لە رێگەی نێوان میاندواو – مهاباد لە پارێزگای ورمێی پێکدادانێکی زنجیرەیی روویدا و شەش کەس بریندار بوون.  ئەمڕۆ هەینی 25ی کانوونی یەکەمی 2026، کۆمەڵەی مانگی سووری پارێزگای ورمێ لە زاری حەمید مەحبووبی، بەڕێوەبەری گشتیی کۆمەڵەکەوە بڵاوی کردەوە، کاژێر 17:10 خولەک لەسەر رێگەی نێوان میاندواو – مەهاباد پێکدادانێکی زنجیرەیی لە نێوان چوار ئۆتۆمبێل روویداوە.  بە گوتەی مەحبووبی، بەپێی ئامارە سەرەتاییەکان، تاوەکو ئێستا شەش کەس بریندار بوون و کۆی ئەوانەی تووشی رووداوەکە بوون، گەیشتووەتە 13 کە",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "883c1007e6b4b95c",
+    "url": "https://www.rudaw.net/sorani/categories/kurdistan/1879842/%D9%84%DB%95-%D9%82%DB%95%D8%B1%D8%B3-%D9%BE%D9%84%DB%95%DB%8C-%DA%AF%DB%95%D8%B1%D9%85%D8%A7-%D8%A8%DB%86-22-%D9%BE%D9%84%DB%95%DB%8C-%DA%98%DB%8E%D8%B1-%D8%B3%D9%81%D8%B1-%D8%AF%D8%A7%D8%A8%DB%95%D8%B2%DB%8C-%D9%88-%D9%82%D9%88%D8%AA%D8%A7%D8%A8%D8%AE%D8%A7%D9%86%DB%95%DA%A9%D8%A7%D9%86-%D8%AF%D8%A7%D8%AE%D8%B1%D8%A7%D9%86",
+    "title": "لە قەرس پلەی گەرما بۆ 22 پلەی ژێر سفر دابەزی و قوتابخانەکان داخران",
+    "title_en": "لە قەرس پلەی گەرما بۆ 22 پلەی ژێر سفر دابەزی و قوتابخانەکان داخران",
+    "summary": " رووداو دیجیتاڵ  شەپۆلێکی سەرمای تووندی سیبیری پارێزگای قەرسی لە باکووری کوردستان گرتووەتەوە و پلەی گەرما بۆ 22 پلەی ژێر سفری سیلیزی دابەزیوە. دەسەڵاتدارانی ناوچەکەش ناچاربوون پشووی فەرمی لە ناوەندەکانی خوێندن راگەیێنن .  بەرەبەیانی ئەمڕۆ هەینی، 25ـی کانوونی یەکەمی 2026، شەختە و بەستەڵەک سەرتاسەری شارەکەی گرتەوە و بەفرێکی زۆر باری، بەجۆرێک دەرگای ئۆتۆمبێلەکان و شووشەی پەنجەرەی ماڵان بە تەواوی بەستوویانە.  سەرما دیمەنێکی سەرنجڕاکێشی لەسەر بانی باڵەخانەکانی قەرس دروستکردووە؛ بەفر لەسەر بانەکان کۆب",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "6096838973f5b50c",
+    "url": "https://www.rudaw.net/sorani/categories/iraq/1879850/%D8%AD%DB%95%D8%B4%D8%AF%DB%8C-%D8%B4%DB%95%D8%B9%D8%A8%DB%8C-%D8%AF%DB%95%DA%B5%DB%8E%D8%AA-%D9%86%D9%88%D9%88%D8%B3%D8%B1%D8%A7%D9%88%DB%8C-%D9%82%DB%95%D8%AF%DB%95%D8%AE%DB%95%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-%DB%8C%D8%A7%D8%AF%DA%A9%D8%B1%D8%AF%D9%86%DB%95%D9%88%DB%95%DB%8C-%D9%85%D9%88%D9%87%DB%95%D9%86%D8%AF%DB%8C%D8%B3-%D9%88-%D8%B3%D9%88%D9%84%DB%95%DB%8C%D9%85%D8%A7%D9%86%DB%8C-%D8%B3%D8%A7%D8%AE%D8%AA%DB%95%DB%8C%DB%95",
+    "title": "حەشدی شەعبی دەڵێت نووسراوی قەدەخەکردنی یادکردنەوەی موهەندیس و سولەیمانی ساختەیە",
+    "title_en": "حەشدی شەعبی دەڵێت نووسراوی قەدەخەکردنی یادکردنەوەی موهەندیس و سولەیمانی ساختەیە",
+    "summary": "رووداو دیجیتاڵ  دەستەی حەشدی شەعبی ئەو نووسراوەی رەتکردەوە، گوایە لە نووسینگەی فەرماندەی گشتیی هێزە چەکدارەکانی عێراقەوە دەرچووە و داوای سنووردارکردنی یادی (سەرکردەکانی نەسر) سەرکردەکانی سەرکەوتن، لەنێو دامەزراوە فەرمییەکان و قەدەخەکردنی گردبوونەوە لە شەقامەکاندا دەکات و دەڵێت \"ساختەیە.  رۆژی هەینی 25ـی کانوونی یەکەمی2026، دەستەی حەشدی شەعبی لە روونکردنەوەیەکیدا بڵاویکردووەتەوە و وێنەی نووسراوە بڵاوکراوەکەی هاوپێچ کردووە کە مۆری ساختەی لەسەر داناوە.  لە روونکردنەوەکەدا هاتووە: \"دەمانەوێت ئاماژە ",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "10f7fd30cc6879d5",
+    "url": "https://www.rudaw.net/sorani/categories/world/1879828/%D9%86%DB%95%D8%AA%DB%95%D9%88%DB%95-%DB%8C%DB%95%DA%A9%DA%AF%D8%B1%D8%AA%D9%88%D9%88%DB%95%DA%A9%D8%A7%D9%86-%D9%84%DB%95-2027%D9%80%D8%AF%D8%A7-60-%D9%85%D9%84%DB%8C%DB%86%D9%86-%DA%A9%DB%95%D8%B3-%D9%84%DB%95-%D8%A6%DB%95%D9%81%D8%B1%DB%8C%D9%82%D8%A7-%D9%BE%DB%8E%D9%88%DB%8C%D8%B3%D8%AA%DB%8C%D8%A7%D9%86-%D8%A8%DB%95-%D9%87%D8%A7%D9%88%DA%A9%D8%A7%D8%B1%DB%8C-%D8%AF%DB%95%D8%A8%DB%8E%D8%AA",
+    "title": "نەتەوە یەکگرتووەکان: لە 2027ـدا 60 ملیۆن کەس لە ئەفریقا پێویستیان بە هاوکاری دەبێت",
+    "title_en": "نەتەوە یەکگرتووەکان: لە 2027ـدا 60 ملیۆن کەس لە ئەفریقا پێویستیان بە هاوکاری دەبێت",
+    "summary": " رووداو دیجیتاڵ  راپۆرتێکی نەتەوە یەکگرتووەکان پێشبینی دەکات لە ساڵی 2027ـدا 60.7 ملیۆن کەس لە رۆژهەڵات و باشووری ئەفریقا پێویستیان بە هاوکاریی مرۆیی بێت، لە کاتێکدا لە 2026ـدا نزیکەی 56 ملیۆن کەس بوو.  ئەو ژمارەیە زیاتر لە 10%ـی دانیشتووانی ناوچەکەیە کە نزیکەی 557 ملیۆن کەسن، هەروەها زیاتر لە چارەکی هەموو ئەوانەیە کە لە جیهاندا پێویستیان بە هاوکارییە. نووسینگەی نەتەوە یەکگرتووەکان بۆ هاوئاهەنگیی کاروباری مرۆیی ناوچەکەی وەک گەورەترین ناوەندی قەیرانی مرۆیی لە جیهاندا پۆلێن کردووە.  بەگوێرەی راپۆر",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "4b009afa264bb815",
+    "url": "https://www.rudaw.net/sorani/categories/economic/1879863",
+    "title": "د. جەمال کۆچەر: لەوباوەڕەدا نیم حکومەتی عێراق مووچە بکاتە کارتی گوشار دژی هەرێمی کوردستان",
+    "title_en": "د. جەمال کۆچەر: لەوباوەڕەدا نیم حکومەتی عێراق مووچە بکاتە کارتی گوشار دژی هەرێمی کوردستان",
+    "summary": "",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "bedf04c8be200581",
+    "url": "https://www.rudaw.net/sorani/categories/diaspora/1879833/%D8%B1%DB%8E%DA%98%DB%95%DB%8C-%D8%AF%DB%8C%D9%BE%DB%86%D8%B1%D8%AA%DA%A9%D8%B1%D8%AF%D9%86%DB%95%D9%88%DB%95%DB%8C-%D9%BE%DB%95%D9%86%D8%A7%D8%AE%D9%88%D8%A7%D8%B2%D8%A7%D9%86-%D9%84%DB%95-%D8%A6%DB%95%DA%B5%D9%85%D8%A7%D9%86%DB%8C%D8%A7-%DA%A9%DB%95%D9%85%DB%8C%DA%A9%D8%B1%D8%AF%D9%88%D9%88%DB%95",
+    "title": "رێژەی دیپۆرتکردنەوەی پەناخوازان لە ئەڵمانیا کەمیکردووە",
+    "title_en": "رێژەی دیپۆرتکردنەوەی پەناخوازان لە ئەڵمانیا کەمیکردووە",
+    "summary": " رووداو دیجیتاڵ  بەپێی نوێترین ئامارە فەرمییەکانی حکومەت و پۆلیسی فیدراڵیی ئەڵمانیا، ئامارەکانی دیپۆرتکردنەوە بەراورد بە ساڵی رابردوو کەمیکردووە و رێکارە تووندەکانی سەر سنوور و گەڕانەوەی ئارەزوومەندانە بەردەوامن.  ئامارەکانی 2026: کەمبوونەوەی دیپۆرتکردنەوە  لە حەوت مانگی یەکەمی ئەمساڵدا (کانوونی دووەم تاوەکو تەممووزی 2026)، کۆی گشتیی 14 هەزار و 324 کەس لە ئەڵمانیا دیپۆرتکراونەتەوە. ئەم ژمارەیە بە رێژەی نزیکەی 19% کەمترە بە بەراورد بە هەمان ماوەی ساڵی رابردوو. هەروەها لە چوارچێوەی رێککەوتنی دبلن-",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "87f6bf213c769c40",
+    "url": "https://www.rudaw.net/sorani/categories/multimedia/1879841/%D9%84%DB%95-%D9%81%DB%8E%D8%B3%D8%AA%DB%8C%DA%A4%D8%A7%DA%B5%DB%8E%DA%A9%D8%AF%D8%A7-%D9%84%DB%95-%D9%87%DB%95%D9%88%D9%84%DB%8E%D8%B1-%DA%A9%DA%86-%D9%88-%DA%A9%D9%88%DA%95-%D9%BE%DB%8E%DA%A9%DB%95%D9%88%DB%95-%DB%8C%D8%A7%D8%B1%DB%8C%DB%8C%DB%95-%D9%81%DB%86%D9%84%DA%A9%D9%84%DB%86%D8%B1%DB%8C%DB%8C%DB%95-%DA%A9%D9%88%D8%B1%D8%AF%DB%8C%DB%8C%DB%95%DA%A9%D8%A7%D9%86-%D8%AF%DB%95%DA%A9%DB%95%D9%86",
+    "title": "لە فێستیڤاڵێکدا لە هەولێر کچ و کوڕ پێکەوە یارییە فۆلکلۆرییە کوردییەکان دەکەن",
+    "title_en": "لە فێستیڤاڵێکدا لە هەولێر کچ و کوڕ پێکەوە یارییە فۆلکلۆرییە کوردییەکان دەکەن",
+    "summary": "رووداو دیجیتاڵ  لە شاری هەولێر و بە ئامانجی زیندووکردنەوەی یارییە فۆلکلۆرییەکان، \"فێستیڤاڵی یارییە کوردەوارییەکان\" بەڕێوەچوو.  لە فێستیڤاڵەکەدا کە لەسەر سەربانی \"کۆڵانی 21\" بەڕێوەچوو، هەشت یاریی کوردەواری نمایشکران و بەشداربووان کە تەمەنیان لەنێوان 20 بۆ 25 ساڵ بوو، یارییەکانیان کرد.  شایی موحسین، رێکخەری فێستیڤاڵەکە رایگەیاند، ئامانجیان ئاشناکردنی گەنجانە بە یارییە کۆن و نوێیە کوردییەکان و دوورخستنەوەیانە لە بەکارهێنانی مۆبایل و یارییە ئەلیکترۆنیەکان.  شایی موحسین گوتیشی، \"ئامانج ئەوەیە کچان و ",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "83be903fa0bed53d",
+    "url": "https://www.rudaw.net/kurmanci/categories/interview/1308604/el%C3%AE-falih-zeyd%C3%AE-em-dixwazin-aliy%C3%AAn-nakok-li-hev-kom-bikin-%C3%BB-r%C3%BBpeleke-n%C3%BB-vekin",
+    "title": "Elî Falih Zeydî: Em dixwazin aliyên nakok li hev kom bikin û rûpeleke nû vekin",
+    "title_en": "Elî Falih Zeydî: Em dixwazin aliyên nakok li hev kom bikin û rûpeleke nû vekin",
+    "summary": "Serokwezîrê Îraqê Elî Falih Zeydî got ku destûrê Îraq wekî welatekî federal û Herêma Kurdistanê jî wekî beşeke ji Îraqê pênase kiriye û diyar kir ku divê nakokiyên di navbera hikûmeta federal û hikûmeta herêmê de bandorê li welatiyên Herêma Kurdistanê nekin. Li gorî gotina wî, hikûmet hewl dide pirsgirêkên hilawîstî yên wekî Madeya 140î çareser bike, bihayê benzîn û gazê li Herêma Kurdistanê bike 450 dînar, heta sala 2027an dosyeya koçberan bi dawî bîne, çekan tenê di destê dewletê de kontrol bi",
+    "source": "rudaw-kurmanci",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "18de605f0abc9949",
+    "url": "https://www.rudaw.net/kurmanci/categories/sriye/1308607",
+    "title": "Dr. Neîm Yûsif: Xirîstiyan li Sûriyeyê dewleteke medenî û destûreke sekuler dixwazin",
+    "title_en": "Dr. Neîm Yûsif: Xirîstiyan li Sûriyeyê dewleteke medenî û destûreke sekuler dixwazin",
+    "summary": "Hewlêr (Rûdaw) - Serokê Ebreşiya Dêrên Încîlî yên Xirîstiyanên Sûriyeyê Dr. Neîm Yûsif di hevpeyvîneke taybet a li gel Rûdawê rewşa Xirîstiyanan, atmosfera Cejna Jidayikbûnê, pirsa koçberiyê û daxwazên pêkhateya Xirîstiyan a ji bo paşeroja Sûriyeyê nirxandin. Atmosfera cejnê û helwesta desthilatê Dr. Neîm Yûsif diyar kir ku îsal atmosfera Cejna Jidayikbûnê li Cizîrê û tevahiya Sûriyeyê bi giştî ji salên berê û ji sala borî baştir e. Wî da zanîn ku cejn li kolanan û di nava dêran de bi sirûdan û ",
+    "source": "rudaw-kurmanci",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "c0375c9d7455847f",
+    "url": "https://www.rudaw.net/kurmanci/categories/diaspora/1308606",
+    "title": "Li Brîtanyayê 4 ciwanên Kurd ji ber madeyên hişbir hatin cezakirin",
+    "title_en": "Li Brîtanyayê 4 ciwanên Kurd ji ber madeyên hişbir hatin cezakirin",
+    "summary": "Dusseldorf (Rûdaw) - Polîsên Brîtanyayê toreke mezin a bazirganiya madeyên hişbir têk bir ku çend Kurdan bi rê ve dibir. Dadgeheke Brîtanyayê cezayên giran li 4 ciwanên Kurd birîn. Ew ciwanên ji ber belavkirin û bazirganiya madeyên hişbir hatibûn desteserkirin li dadgehê sûcên wan hatin piştrastkirin. Rojane 30 pound werdigirt Li gorî medyaya Brîtanyayê û zanyariyên polîsan, yek ji wan ciwanan Omer M.yê 22 salî ye. Berê mafê manê yê li Brîtanyayê ji Omer M. hatibû standin û ew ji welat hatibû de",
+    "source": "rudaw-kurmanci",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "ad5ebf14159bbb07",
+    "url": "https://www.rudaw.net/kurmanci/categories/diaspora/1308605",
+    "title": "Li Almanyayê mizgîniya 2027an: Îmtihana şofêriyê dê bi Kurdî be",
+    "title_en": "Li Almanyayê mizgîniya 2027an: Îmtihana şofêriyê dê bi Kurdî be",
+    "summary": "Dusseldorf (Rûdaw) - Li bajarê Mindenê yê Almanyayê, ciwanekî Kurd ê bi navê Gandî Mihemed ku xelkê Rojavayê Kurdistanê ye, bi awayekî serkeftî moleta şofêriyê bi dest xist. Gandî tevî zehmetiya mesref û demê karî vê qonaxa girîng derbas bike. Wekî ku ew bi xwe dibêje, ew ji ber serkeftina di vê îmtihanê de gelekî kêfxweş e. Reformên 2027an û îmtihana bi Kurdî Li aliyê din, hikûmeta Almanyayê ji bo sala 2027an di sîstema moleta şofêriyê de çend reformên nû yên yasayî pesend kirine ku armanca wan",
+    "source": "rudaw-kurmanci",
+    "category": "general",
+    "sentiment": "positive",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "b9379f85365d08bf",
+    "url": "https://www.rudaw.net/kurmanci/categories/hevpeyvn/1308604",
+    "title": "Elî Falih Zeydî: Em dixwazin aliyên nakok li hev kom bikin û rûpeleke nû vekin",
+    "title_en": "Elî Falih Zeydî: Em dixwazin aliyên nakok li hev kom bikin û rûpeleke nû vekin",
+    "summary": "Serokwezîrê Îraqê Elî Falih Zeydî got ku destûrê Îraq wekî welatekî federal û Herêma Kurdistanê jî wekî beşeke ji Îraqê pênase kiriye û diyar kir ku divê nakokiyên di navbera hikûmeta federal û hikûmeta herêmê de bandorê li welatiyên Herêma Kurdistanê nekin. Li gorî gotina wî, hikûmet hewl dide pirsgirêkên hilawîstî yên wekî Madeya 140î çareser bike, bihayê benzîn û gazê li Herêma Kurdistanê bike 450 dînar, heta sala 2027an dosyeya koçberan bi dawî bîne, çekan tenê di destê dewletê de kontrol bi",
+    "source": "rudaw-kurmanci",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "d3957190e1141829",
+    "url": "https://www.rudaw.net/kurmanci/categories/kurdistan/1308603",
+    "title": "QERS - Sermaya Sîbîryayê bajar qerisand: Dibistan hatin girtin",
+    "title_en": "QERS - Sermaya Sîbîryayê bajar qerisand: Dibistan hatin girtin",
+    "summary": "Hewlêr (Rûdaw) - Pêleke sermaya tund a Sîbîryayê parêzgeha Qersê ya Bakurê Kurdistanê girtiye ber xwe û pileyên germê daketine 22 pileyên bin sifirê. Rayedarên parêzgehê jî neçar man li dibistan û navendên xwendinê betlaneya fermî ragihînin. Sibeha îro (25ê Kanûna Pêşîn) şexte û qeşayê tevahiya bajêr girt û berfeke zêde bariya. Ji ber sermaya zêde deriyên otomobîlan û camên pencereyên malan bi temamî qerisîn. Şembelîkên qeşayê yên bi qasî avahiyan Sermayê li ser banên avahiyên Qersê dîmenekî bal",
+    "source": "rudaw-kurmanci",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "52739c90ed2462cc",
+    "url": "https://www.rudaw.net/kurmanci/categories/syria/1308607",
+    "title": "Dr. Neîm Yûsif: Xirîstiyan li Sûriyeyê dewleteke medenî û destûreke sekuler dixwazin",
+    "title_en": "Dr. Neîm Yûsif: Xirîstiyan li Sûriyeyê dewleteke medenî û destûreke sekuler dixwazin",
+    "summary": "Hewlêr (Rûdaw) - Serokê Ebreşiya Dêrên Încîlî yên Xirîstiyanên Sûriyeyê Dr. Neîm Yûsif di hevpeyvîneke taybet a li gel Rûdawê rewşa Xirîstiyanan, atmosfera Cejna Jidayikbûnê, pirsa koçberiyê û daxwazên pêkhateya Xirîstiyan a ji bo paşeroja Sûriyeyê nirxandin. Atmosfera cejnê û helwesta desthilatê Dr. Neîm Yûsif diyar kir ku îsal atmosfera Cejna Jidayikbûnê li Cizîrê û tevahiya Sûriyeyê bi giştî ji salên berê û ji sala borî baştir e. Wî da zanîn ku cejn li kolanan û di nava dêran de bi sirûdan û ",
+    "source": "rudaw-kurmanci",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "611497591e696f62",
+    "url": "https://www.rudaw.net/kurmanci/categories/sport/1308591/gamerek%C3%AE-kurd-li-ser-asta-c%C3%AEhan%C3%AA-b%C3%BB-heftem%C3%AEn-em-d%C3%AA-bi-cil%C3%AAn-kurd%C3%AE-bi%C3%A7in-japonyay%C3%AA",
+    "title": "Gamerekî Kurd li ser asta cîhanê bû heftemîn: Em dê bi cilên Kurdî biçin Japonyayê",
+    "title_en": "Gamerekî Kurd li ser asta cîhanê bû heftemîn: Em dê bi cilên Kurdî biçin Japonyayê",
+    "summary": "Hewlêr (Rûdaw) - Gamerê ji Dihokê Hêzdar Ebdullah ku bi nasnavê \"Force Badînî\" tê naskirin di pêşbirka gamingê ya \"Like Fest\" a platforma TikTokê de li ser asta cîhanê bû heftemîn. Biryar e Hêzdar Ebdullah ji bo wergirtina xelatê biçe Tokyoya paytexta Japonyayê. Hêzdar Ebdullah ji Tora Medyayî ya Rûdawê re ragihand: \"Bi piştgiriya hemû xelkê xwe yê ezîz, me karî em di wê pêşbirkê de bi ser bikevin û li ser asta cîhanê bibin heftemîn.\" Wî da zanîn ku bi komkirina 20 milyon û 700 hezar dengî ev pi",
+    "source": "rudaw-kurmanci",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "84f54aa8f024e76d",
+    "url": "https://www.rudaw.net/kurmanci/categories/kurdistan/1308575/hpgy%C3%AA-nasnamey%C3%AAn-2-endam%C3%AAn-xwe-y%C3%AAn-tirk-e%C5%9Fkere-kirin",
+    "title": "HPGyê nasnameyên 2 endamên xwe yên Tirk eşkere kirin",
+    "title_en": "HPGyê nasnameyên 2 endamên xwe yên Tirk eşkere kirin",
+    "summary": "Hewlêr (Rûdaw) - HPGyê ragihand ku du endamên wê yên Tirk ên ji Konya û Çorumê canê xwe ji daye. HPGyê di daxuyaniya ku 23yê Kanûna Pêşîn a 2026an belav kir de, pêvajoyên tevlîbûna rêxistinê yên Erdogan Unalê bi nasnavê “Dogan Nurhak” û Haydar Demîrelê bi nasnavê “Bager Toros” herêmên ku lê xebitîne û hûrgiliyên mirina wan parve kirin. Erdogan Unal sala 1992yan tevlî PKKyê bû Li gorî daxuyaniya HPGyê, Erdogan Unalê bi nasnavê “Dogan Nurhak” li navçeya Eregliyê ya Konyayê ji dayîk bûye û sala 199",
+    "source": "rudaw-kurmanci",
+    "category": "security",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "a9dc0f9c0e1bc5c8",
+    "url": "https://www.rudaw.net/kurmanci/categories/kurdistan/1308571/h%C3%AAla-asman%C3%AE-ya-s%C3%BBriyey%C3%AA-dest-bi-ge%C5%9Ft%C3%AAn-hewl%C3%AAr%C3%AA-dike",
+    "title": "Hêla Asmanî ya Sûriyeyê dest bi geştên Hewlêrê dike",
+    "title_en": "Hêla Asmanî ya Sûriyeyê dest bi geştên Hewlêrê dike",
+    "summary": "Hewlêr (Rûdaw) - Hêla Asmanî ya Sûriyeyê amadehiyan dike ku Kanûna Paşîn a 2027an geştên xwe yên ber bi Hewlêr û Bexdayê ve bide destpêkirin. Ev gav di çarçoveya plana stratejîk a berfirehkirina tora geştan û bihêzkirina pêwendiyên asmanî yên herêmî de tê avêtin. Serokê Desteya Giştî ya Balafirvaniya Sivîl a Sûriyeyê Omer Husrî li ser hesabê xwe yê tora civakî ya Xê daxuyaniyek belav kir. Omer Husrî ragihand ku ev gav dê beşdarî bihêzkirina liv û tevgera veguhastina asmanî ya di navbera Sûriye û",
+    "source": "rudaw-kurmanci",
+    "category": "fire",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
     "id": "47e4df5eeb84d527",
     "url": "https://www.rudaw.net/english/middleeast/iraq/110520264",
     "title": "Iraq affirms no ‘unauthorized’ bases, forces present in southern desert",
