@@ -583630,6 +583630,888 @@
     }
   },
   {
+    "id": "8906917add2f71bd",
+    "url": "https://www.rudaw.net/english/categories/iraq/1080881/iraq-closes-airspace-for-24-hours-due-to-renewed-us-israeli-strikes-on-ira",
+    "title": "Iraq closes airspace for 24 hours due to renewed US-Israeli strikes on Ira",
+    "title_en": "Iraq closes airspace for 24 hours due to renewed US-Israeli strikes on Ira",
+    "summary": "ERBIL, Kurdistan Region - Iraq on Saturday announced the closure of its airspace for 24 hours amid renewed US-Israeli strikes on neighboring Iran, as missiles were seen flying over several Iraqi provinces and airstrikes targeted Iraqi armed forces in multiple locations.  The Iraqi Civil Aviation Authority announced the temporary suspension of all incoming, outgoing and transit flights as a “precautionary measure,” citing escalating regional tensions.  “The situation will be reassessed, and the d",
+    "source": "rudaw-english",
+    "category": "security",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "ea669831a025bacf",
+    "url": "https://www.rudaw.net/english/categories/iraq/1080880/three-iraqi-soldiers-killed-14-wounded-in-airstrikes-on-western-iraq",
+    "title": "Three Iraqi soldiers killed, 14 wounded in airstrikes on western Iraq",
+    "title_en": "Three Iraqi soldiers killed, 14 wounded in airstrikes on western Iraq",
+    "summary": "ERBIL, Kurdistan Region - Three Iraqi soldiers were killed and 14 others wounded in a series of airstrikes targeting a military base in western Anbar province early Saturday, Iraq’s defense ministry announced, amid renewed US-Israeli airstrikes on Iran.  Defense ministry spokesperson Yehia Rasool said in a statement that three airstrikes targeted a position belonging to the Iraqi army’s 19th Brigade, 5th Division, in the Abila area of Rutba district.  The ministry condemned the attacks as a “bla",
+    "source": "rudaw-english",
+    "category": "security",
+    "sentiment": "negative",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "c9af5871da06ff57",
+    "url": "https://www.rudaw.net/english/categories/world/1080879/growing-iranian-assasination-threats-against-trump-senior-officials-behind-new-strikes-us",
+    "title": "Growing Iranian assasination threats against Trump, senior officials behind new strikes: US",
+    "title_en": "Growing Iranian assasination threats against Trump, senior officials behind new strikes: US",
+    "summary": "ERBIL, Kurdistan Region - The White House on Saturday cited an escalation in alleged Iranian plots to assassinate US President Donald Trump, members of his family and senior American officials among the reasons behind Washington’s renewed military campaign against Iran.  “I urge Congress and the World to review specific Intelligence, which I have recently declassified. In doing so, it will be clear to all that I had an absolute duty to act,” Trump wrote on Truth Social.  “The IRGC is the Global ",
+    "source": "rudaw-english",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "435bf36ba75a5a59",
+    "url": "https://www.rudaw.net/english/categories/kurdistan/1080878/kdpi-says-base-targeted-by-iranian-drone-in-erbil-province",
+    "title": "KDPI says base targeted by Iranian drone in Erbil province",
+    "title_en": "KDPI says base targeted by Iranian drone in Erbil province",
+    "summary": "ERBIL, Kurdistan Region - An explosive-laden drone targeted a base belonging to the Iranian Kurdish opposition Kurdistan Democratic Party of Iran (KDPI) in Erbil province’s Balisan subdistrict on Saturday, a party official told Rudaw English, blaming Tehran for the attack and reporting no casualties.  \"The Islamic Republic of Iran attacked one of our headquarters in Balisan Valley with a Hadid-type drone,\" Amanj Zibayi, head of the KDPI’s relations department, said.  The attack comes as the Unit",
+    "source": "rudaw-english",
+    "category": "security",
+    "sentiment": "negative",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "4e8d7d151c3df29d",
+    "url": "https://www.rudaw.net/english/categories/iraq/1080877/iraq-s-pmf-says-10-fighters-killed-10-wounded-in-overnight-strikes",
+    "title": "Iraq’s PMF says 10 fighters killed, 10 wounded in overnight strikes",
+    "title_en": "Iraq’s PMF says 10 fighters killed, 10 wounded in overnight strikes",
+    "summary": "ERBIL, Kurdistan Region - Iraq’s Popular Mobilization Forces (PMF) on Saturday said 10 of its fighters were killed and 10 others wounded in a series of overnight strikes targeting its positions and civilian sites across several Iraqi provinces.  Four fighters were killed in a strike on the PMF headquarters in Baghdad’s fortified Green Zone, three in an attack on a Shiite religious hall in Karbala, and three others in separate strikes in western Anbar province, the PMF said in a preliminary casua",
+    "source": "rudaw-english",
+    "category": "security",
+    "sentiment": "negative",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "cead5bf35a830654",
+    "url": "https://www.rudaw.net/english/categories/iran/1080876/iran-threatens-to-strike-gulf-oil-terminals-as-us-israeli-attacks-intensify",
+    "title": "Iran threatens to strike Gulf oil terminals as US-Israeli attacks intensify",
+    "title_en": "Iran threatens to strike Gulf oil terminals as US-Israeli attacks intensify",
+    "summary": "ERBIL, Kurdistan Region - Iran’s Islamic Revolutionary Guard Corps (IRGC) on Saturday threatened to strike oil terminals across the Persian Gulf and the Gulf of Oman, announcing a ban on tankers docking at the facilities from 5 pm Tehran time in retaliation for renewed US-Israeli attacks.  “From 5 pm today, January 2, Tehran time, the docking of oil tankers at oil terminals in the Persian Gulf and the Gulf of Oman is prohibited, and any oil terminal that violates this order is a legitimate targe",
+    "source": "rudaw-english",
+    "category": "security",
+    "sentiment": "negative",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "d1730356f8b675f2",
+    "url": "https://www.rudaw.net/english/categories/iraq/1080875/iraqi-pm-condemns-deadly-strikes-vows-iraq-will-not-become-battleground-for-settling",
+    "title": "Iraqi PM condemns deadly strikes, vows Iraq will not become battleground for settling scores",
+    "title_en": "Iraqi PM condemns deadly strikes, vows Iraq will not become battleground for settling scores",
+    "summary": "ERBIL, Kurdistan Region - Iraqi Prime Minister Ali al-Zaidi condemned early Saturday deadly strikes targeting several locations across the country, including the headquarters of the Popular Mobilization Forces (PMF) in Baghdad, ordering an investigation to identify those responsible.  Zaidi, who also serves as commander-in-chief of Iraq’s armed forces, visited the PMF headquarters and wounded victims early Saturday, receiving a detailed briefing on the attacks and their repercussions, according ",
+    "source": "rudaw-english",
+    "category": "security",
+    "sentiment": "negative",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "a62009ddb92332c0",
+    "url": "https://www.rudaw.net/english/categories/opinions/1080868/is-zaidi-kurdistan-s-thornbush",
+    "title": "Is Zaidi Kurdistan’s Thornbush?Three thousand years ago, Jotham told a story about trees looking for a king. The olive tree refused. It had oil to produce. The fig tree preferred its fruit, and the vine had wine to offer. None wished to abandon its productive work for the privilege of ruling the forest. Eventually, the trees approached the thornbush.",
+    "title_en": "Is Zaidi Kurdistan’s Thornbush?Three thousand years ago, Jotham told a story about trees looking for a king. The olive tree refused. It had oil to produce. The fig tree preferred its fruit, and the vine had wine to offer. None wished to abandon its productive work for the privilege of ruling the forest. Eventually, the trees approached the thornbush.",
+    "summary": "",
+    "source": "rudaw-english",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "54ba57bb259f4f9e",
+    "url": "https://www.rudaw.net/sorani/categories/middleeast/1880513/%D8%B3%D9%88%D9%BE%D8%A7%DB%8C-%D8%A6%DB%8C%D8%B3%D8%B1%D8%A7%D8%A6%DB%8C%D9%84-%D8%A8%DB%95-%D8%AF%DB%95%DB%8C%D8%A7%D9%86-%D9%81%DA%95%DB%86%DA%A9%DB%95%DB%8C-%D8%AC%DB%95%D9%86%DA%AF%DB%8C-%D9%BE%DB%8E%DA%AF%DB%95-%D9%85%D9%88%D9%88%D8%B4%DB%95%DA%A9%DB%8C%DB%8C%DB%95%DA%A9%D8%A7%D9%86-%D9%88-%D8%A8%DB%95%D8%B1%DA%AF%D8%B1%DB%8C%DB%8C-%D8%A6%D8%A7%D8%B3%D9%85%D8%A7%D9%86%DB%8C%DB%8C-%D8%A6%DB%8E%D8%B1%D8%A7%D9%86%D9%85%D8%A7%D9%86",
+    "title": "سوپای ئیسرائیل: بە دەیان فڕۆکەی جەنگی پێگە مووشەکییەکان و بەرگریی ئاسمانیی ئێرانمان بۆردوومان کردووە",
+    "title_en": "سوپای ئیسرائیل: بە دەیان فڕۆکەی جەنگی پێگە مووشەکییەکان و بەرگریی ئاسمانیی ئێرانمان بۆردوومان کردووە",
+    "summary": "رووداو دیجیتاڵ  سوپای ئیسرائیل رایدەگەیێنێت، هێزی ئاسمانیی وڵاتەکەی بە چەند شەپۆلێک هێرشی وردی کردووەتە سەر پێگەکانی هەڵدانی مووشەک و سیستەمەکانی بەرگریی ئاسمانیی ئێران و جەختیش دەکاتەوە کە لە چڕکردنەوەی هێرشەکانیان بەردەوام دەبن.  لە راگەیێندراوێکدا، سوپای ئیسرائیل ئاماژەی بەوە کردووە کە ئۆپەراسیۆنە ئاسمانییەکان لە چەند کاژێری رابردوودا بە بەشداریی دەیان فڕۆکە ئەنجامدراون.  سوپای ئیسرائیل لە راگەیێندراوەکەیدا دەڵێت: \"لە ماوەی چەند کاژێری رابردوودا و بە چەند شەپۆلێک، دەیان فڕۆکەی جەنگیی هێزی ئاس",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "cb11be74ce3f53c5",
+    "url": "https://www.rudaw.net/sorani/categories/iraq/1880512/%D9%87%DB%8E%DA%B5%DB%8C-%D8%A6%D8%A7%D8%B3%D9%85%D8%A7%D9%86%DB%8C%DB%8C-%D8%B4%D8%A7%D9%87%D8%A7%D9%86%DB%95%DB%8C-%D8%A6%D9%88%D8%B1%D8%AF%D9%86-%DA%AF%DB%95%D8%B4%D8%AA%DB%95%DA%A9%D8%A7%D9%86%DB%8C-%D8%A8%DB%86-%D8%B3%D9%88%D9%88%D8%B1%DB%8C%D8%A7-%D9%88-%D8%B9%DB%8E%D8%B1%D8%A7%D9%82-%D8%B1%D8%A7%DA%AF%D8%B1%D8%AA",
+    "title": "هێڵی ئاسمانیی شاهانەی ئوردن گەشتەکانی بۆ سووریا و عێراق راگرت",
+    "title_en": "هێڵی ئاسمانیی شاهانەی ئوردن گەشتەکانی بۆ سووریا و عێراق راگرت",
+    "summary": "رووداو دیجیتاڵ  هێڵی ئاسمانیی شاهانەی ئوردن رایگەیاند، بەهۆی پێشهاتە ئەمنییەکانی ئێستای ناوچەکە و داخستنی ئاسمانی ژمارەیەک لە وڵاتانی ناوچەکە، گەشتە بەرنامەبۆداڕێژراوەکانی ئەمڕۆی بۆ سووریا و عێراق راگرتووە.  راگەیێندراوەکە لە کاتێکدایە، ئەمڕۆ دەسەڵاتی فڕۆکەوانیی مەدەنیی عێراق بڵاویکردەوە، بەهۆی زیادبوونی گرژییە هەرێمییەکانی ناوچەکە و وەک رێکارێکی کاتی و خۆپارێزی، ئاسمانی عێراق بۆ 24 کاژێر بە رووی سەرجەم گەشتە ئاسمانییەکاندا دادەخرێ.  دەسەڵاتی فڕۆکەوانیی مەدەنیی عێراق رایگەیاند: \"بڕیاری داخستنی ئ",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "56569ad98806d860",
+    "url": "https://www.rudaw.net/sorani/categories/iraq/1880510/%D8%B9%DB%8E%D8%B1%D8%A7%D9%82-%D8%A6%D8%A7%D8%B3%D9%85%D8%A7%D9%86%DB%8C-%D9%88%DA%B5%D8%A7%D8%AA%DB%95%DA%A9%DB%95%DB%8C-%D9%88-%D9%87%DB%95%D8%B1%DB%8E%D9%85%DB%8C-%DA%A9%D9%88%D8%B1%D8%AF%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%DB%86-24-%DA%A9%D8%A7%DA%98%DB%8E%D8%B1-%D8%AF%D8%A7%D8%AF%DB%95%D8%AE%D8%A7%D8%AA",
+    "title": "عێراق ئاسمانی وڵاتەکەی و هەرێمی کوردستان بۆ 24 کاژێر دادەخات",
+    "title_en": "عێراق ئاسمانی وڵاتەکەی و هەرێمی کوردستان بۆ 24 کاژێر دادەخات",
+    "summary": "رووداو دیجیتاڵ  دەسەڵاتی فڕۆکەوانیی مەدەنیی عێراق دەڵێ، بەهۆی زیادبوونی گرژییە هەرێمییەکانی ناوچەکە و وەک رێکارێکی کاتی و خۆپارێزی، ئاسمانی عێراق بۆ 24 کاژێر بە رووی سەرجەم گەشتە ئاسمانییەکاندا دادەخرێ.  ئەمڕۆ شەممە 2ـی کانوونی دووەمی2027، دەسەڵاتی فڕۆکەوانیی مەدەنیی عێراق رایگەیاند: \"بڕیاری داخستنی ئاسمانی عێراق هەموو ئەو فڕۆکانە دەگرێتەوە کە دێنە نێو عێراق، ئەوانەی گەشت دەکەن و ئەوانەیشی بە ئاسمانی وڵاتدا تێدەپەڕن، ئەویش بە شێوەیەکی کاتی و خۆپارێزی بۆ 24 کاژێر، دواتریش دۆخەکە دووبارە هەڵدەسەنگ",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "425383a79f032d13",
+    "url": "https://www.rudaw.net/sorani/categories/kurdistan/1880509/%D8%A8%DB%95%DA%95%DB%8E%D9%88%DB%95%D8%A8%DB%95%D8%B1%DB%8C-%D9%81%DA%95%DB%86%DA%A9%DB%95%D8%AE%D8%A7%D9%86%DB%95%DB%8C-%D9%87%DB%95%D9%88%D9%84%DB%8E%D8%B1-%D8%A8%DB%86-%D8%B1%D9%88%D9%88%D8%AF%D8%A7%D9%88-%DA%AF%DB%95%D8%B4%D8%AA%DB%95-%D8%A6%D8%A7%D8%B3%D9%85%D8%A7%D9%86%DB%8C%DB%8C%DB%95%DA%A9%D8%A7%D9%86-%D8%B1%D8%A7%DA%AF%DB%8C%D8%B1%D8%A7%D9%88%D9%86",
+    "title": "بەڕێوەبەری فڕۆکەخانەی هەولێر بۆ رووداو: گەشتە ئاسمانییەکان راگیراون",
+    "title_en": "بەڕێوەبەری فڕۆکەخانەی هەولێر بۆ رووداو: گەشتە ئاسمانییەکان راگیراون",
+    "summary": " رووداو دیجیتاڵ بەڕێوەبەری فڕۆکەخانەی هەولێر دەڵێ، شەوی رابردوو دەسەڵاتی فڕۆکەوانیی عێراق ئاسمانی عێراقی داخست؛ ئاماژە بەوەش دەکات، گەشتە ئاسمانییەکانی فڕۆکەخانەی هەولێریش راگیراون.  ئەمڕۆ شەممە، 2ـی کانوونی دووەمی 2027، ئەحمەد هۆشیار، بەڕێوەبەری فڕۆکەخانەی نێودەوڵەتیی هەولێر بە رووداوی راگەیاند، گەشتە ئاسمانییەکانی فڕۆکەخانەی نێودەوڵەتیی هەولێر لەسەر داوای دەسەڵاتی فڕۆکەوانیی عێراق راگیراون.  ئەحمەد هۆشیار گوتی، بەهۆی مەترسیی هێرش و نائارامیی ئاسمانی ناوچەکە لە شەوی رابردووەوە، دەسەڵاتی فڕۆکەوا",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "e80a44e6eaf45c75",
+    "url": "https://www.rudaw.net/sorani/categories/sport/1880514",
+    "title": "بۆ شوێنگرتنەوەی ئێندریک، مۆرینیۆ هێرشبەرێکی دڵخوازی خۆی دەباتە ریال مەدرید",
+    "title_en": "بۆ شوێنگرتنەوەی ئێندریک، مۆرینیۆ هێرشبەرێکی دڵخوازی خۆی دەباتە ریال مەدرید",
+    "summary": "رووداو دیجیتاڵ  میدیای ئیسپانیا ئاشکرایانکردووە، بۆ پڕکردنەوەی ئەو بۆشاییەی پێکانی ئێندریکی هێرشبەر، لە پێکهاتەی ریال مەدریددا دروستیدەکات ، جۆزێ مۆرینیۆ پەنا بۆ یەکێک لە یاریزانە دێرینەکانی خۆی دەبات.  ئێندریک پەنجەیەکی پێی شکاوە و بڕیارە نەشتەرگەری بکات و بەوەش تاوەکو کۆتایی وەرز ناگەڕێتەوە، جۆزێ مۆرینیۆش بۆ پڕکردنەوەی شوێنی ئەو، بڕیاریداوە هێرشبەرێکی پێشووی خۆی لە رۆما بباتە ریال مەدرید.  ئەگەرچی ئێندریک یەدەگ بوو و سووربوو لەسەرئەوەی لە یانەکە بڕوات، تاوەکو هەلی زیاتری یارییکردنی هەبێت، بەڵا",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "d5285712010bc630",
+    "url": "https://www.rudaw.net/sorani/categories/middleeast/1880511",
+    "title": "دەنگی تەقینەوەی نوێ لە دووبەی و بەحرێن بیسترا",
+    "title_en": "دەنگی تەقینەوەی نوێ لە دووبەی و بەحرێن بیسترا",
+    "summary": "رووداو دیجیتاڵ  دەنگی چەند تەقینەوەیەکی نوێ لە دووبەی بیسترا، ئەوەش کەمێک دوای ئەوەی دەسەڵاتداران لە رێگەی مۆبایلەوە ئاگادارکردنەوەیەکیان بۆ دانیشتووان نارد و داوایان لێکردن خۆیان بپارێزن و هۆشدارییان لە \"هەڕەشەیەکی مووشەکی\" دا؛ هاوکات دەنگی تەقینەوە لە بەحرێنیش بیسترا و زەنگی ئاگادارکردنەوە لەوێ لێدرا.  ئەم تەقینەوانە چەند کاژێرێکی کەم دوای زنجیرە هێرشی یەکەم هاتن کە تاران بەرپرسیارێتیی خۆی لێ راگەیاند وەک وەڵامێک بۆ هێرشە نوێیەکانی ئەمریکا و ئیسرائیل بۆ سەر ئێران.  لە لایەکی دیکەوە و هەر بەهۆی",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "6ef2d6a11ebaaee4",
+    "url": "https://www.rudaw.net/sorani/categories/kurdistan/1880509",
+    "title": "بەڕێوەبەری فڕۆکەخانەی هەولێر بۆ رووداو: گەشتە ئاسمانییەکان راگیراون",
+    "title_en": "بەڕێوەبەری فڕۆکەخانەی هەولێر بۆ رووداو: گەشتە ئاسمانییەکان راگیراون",
+    "summary": " رووداو دیجیتاڵ بەڕێوەبەری فڕۆکەخانەی هەولێر دەڵێ، شەوی رابردوو دەسەڵاتی فڕۆکەوانیی عێراق ئاسمانی عێراقی داخست؛ ئاماژە بەوەش دەکات، گەشتە ئاسمانییەکانی فڕۆکەخانەی هەولێریش راگیراون.  ئەمڕۆ شەممە، 2ـی کانوونی دووەمی 2027، ئەحمەد هۆشیار، بەڕێوەبەری فڕۆکەخانەی نێودەوڵەتیی هەولێر بە رووداوی راگەیاند، گەشتە ئاسمانییەکانی فڕۆکەخانەی نێودەوڵەتیی هەولێر لەسەر داوای دەسەڵاتی فڕۆکەوانیی عێراق راگیراون.  ئەحمەد هۆشیار گوتی، بەهۆی مەترسیی هێرش و نائارامیی ئاسمانی ناوچەکە لە شەوی رابردووەوە، دەسەڵاتی فڕۆکەوا",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "46d558da225d968c",
+    "url": "https://www.rudaw.net/sorani/categories/kurdistan/1880507",
+    "title": "پردی سەر دەریاچەی ورمێ بۆردوومان کرا",
+    "title_en": "پردی سەر دەریاچەی ورمێ بۆردوومان کرا",
+    "summary": "رووداو دیجیتاڵ  پردی سەر دەریاچەی ورمێی رۆژهەڵاتی کوردستان بۆردوومان کرا و ئەوەش کاریگەری لەسەر هاتووچۆ هەیە.  میدیای ئێران بڵاویکردەوە، لە ئەنجامی هێرشە ئاسمانییەکانی ئەمریکا و ئیسرائیل لە بەرەبەیانیی رۆژی شەممە 02-01-2027، پردی پەڕینەوەی دەریاچەی ورمێ زیانی بەرکەوتووە و بەو هۆیەوە رێگەی هاتووچۆی نێوان تەورێز و ورمێ تاوەکو کاتێکی نادیار داخرا.  بەگوێرەی راگەیێندراوی رێگەوبانی ئازەربایجانی رۆژهەڵات و بەڕێوەبەرایەتیی گشتیی رێگەوبانی ئازەربایجانی رۆژئاوا، لە هێرشە ئاسمانییەکانی ئەمریکا و ئیسرائیل ",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "bf93c3ea44f67463",
+    "url": "https://www.rudaw.net/sorani/categories/iraq/1880505",
+    "title": "وەزارەتی بەرگریی عێراق: 17 سەربازمان شەهید و بریندار بوون",
+    "title_en": "وەزارەتی بەرگریی عێراق: 17 سەربازمان شەهید و بریندار بوون",
+    "summary": "رووداو دیجیتاڵ  وەزارەتی بەرگریی عێراق هێرشە ئاسمانییەکانی بەرەبەیانی ئەمڕۆ شەممەی بۆ سەر پێگەیەکی سوپای عێراق لە قەزای روتبە لە پارێزگای ئەنبار سەرکۆنە کرد و رایگەیاند، لە ئەنجامی سێ هێرشی ئاسمانییەوە سێ سەرباز کوژراون و 14ـی دیکەش بریندار بوون.  ئەمڕۆ شەممە، 2ـی کانوونی دووەمی2026، لیوا یەحیا رەسوول، گوتەبێژی وەزارەتی بەرگریی عێراق رایگەیاند: \"بەرەبەیانی ئەمڕۆ بارەگای سرییەی یەکەمی سەر بە فەوجی دووی لیوای 19 لە فیرقەی پێنجی سوپای عێراق، لە ناوچەی ئەبیلە لە قەزای روتبەی پارێزگای ئەنبار، بە سێ ه",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "e687e6241f90c2f4",
+    "url": "https://www.rudaw.net/sorani/categories/kurdistan/1880506",
+    "title": "دەنگی چوار تەقینەوەی بەهێز لە هەولێر بیستران",
+    "title_en": "دەنگی چوار تەقینەوەی بەهێز لە هەولێر بیستران",
+    "summary": "رووداو دیجیتاڵ  بەیانیی ئەمڕۆ شەممە، چەند جارێک هێرش کرایە سەر شاری هەولێر. سەرچاوەیەکی ئەمنی بە رووداوی گوت، دیار نییە هێرشەکان لە رێگەی مووشەکەوە بوون یان درۆن.  ئەمڕۆ شەممە، 2ـی کانوونی دووەمی 2027، سەرچاوەیەکی ئەمنی بە رووداوی گوت: \"بەیانیی ئەمڕۆ چەند جارێک مووشەک و درۆن لە ئاسمانی هەولێر بینران، بەڵام دیار نییە دەنگی ئەو چوار تەقینەوەیەی لە نزیک فڕۆکەخانەی نێودەوڵەتیی هەولێر بیستران، هێرشی مووشەکی بوون یان درۆنی.\"  سەبارەت بە زیانەکان، ئەو سەرچاوەیە گوتی، تاوەکو ئێستا زیانەکان نەزانراون و ه",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "8d4967210b63304c",
+    "url": "https://www.rudaw.net/sorani/categories/kurdistan/1880504",
+    "title": "هێرشکرایە سەر هەولێر و زیان بەر شەقام و ئۆتۆمبێل کەوتووە",
+    "title_en": "هێرشکرایە سەر هەولێر و زیان بەر شەقام و ئۆتۆمبێل کەوتووە",
+    "summary": "رووداو دیجیتاڵ  زنجیرەیەک هێرشکرایە سەر هەولێر و فڕۆکەخانەی نێودەوڵەتیی شارەکە کراوەتە ئامانج، هاوکات لە شەقامی 100 مەتری پارچەی مووشەک بەر ئۆتۆمبێلێک کەوتووە.  تاوەکو ئێستا چوار جار هێرش کراوەتە سەر فڕۆکەخانەی نێودەوڵەتیی هەولێر، دوای هێرشەکە دووکەڵێکی رەشی گەورە ئاسمانی شارەکەی گرتووە.  هەروەها لە شەقامی 100 مەتریی هەولێر پارچەی مووشەک بەر ئۆتۆمبێلێک کەوتووە و زیانی بە شەقامەکەش گەیاندووە، بەڵام تاوەکو ئێستا تەواوی زەرەر و زیانی دیار نییە.  شۆفێری یەکێک لە ئۆتۆمبێلەکان قسەی بۆ پەیامنێری رووداو",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "746165274cae0323",
+    "url": "https://www.rudaw.net/sorani/categories/middleeast/1880502",
+    "title": "لە ئەنجامی کەوتنەخوارەوەی پاشماوەی تەنێکی تێکشکێندراو لە دووبەی کەسێک گیانی لەدەستدا",
+    "title_en": "لە ئەنجامی کەوتنەخوارەوەی پاشماوەی تەنێکی تێکشکێندراو لە دووبەی کەسێک گیانی لەدەستدا",
+    "summary": "رووداو دیجیتاڵ  لە ناوچەی نەد شەبای شاری دووبەی لە ئیمارات، پاشماوەی تەنێک بەر باڵەخانەیەک کەوت و بووەهۆی گیانلەدەستدانی هاووڵاتییەکی هیندستانی و برینداربوونی دووکەسی دیکە.  ئەمڕۆ شەممە 2ـی کانوونی دووەمی 2027، نووسینگەی راگەیاندنی دووبەی لە پۆستێکدا لە تۆڕی کۆمەڵایەتیی ئێکس بڵاویکردەوە، لایەنە پەیوەندیدارەکان و تیمەکانی فریاکەوتن دەستبەجێ چوونە شوێنی رووداوەکە.  بەگوێرەی راگەیێندراوەکە، رووداوەکە دوای ئەوە بووە کە سیستمی بەرگریی ئاسمانی تەنێکی تێکشکاندووە و پاشماوەکەی بەسەر باڵەخانەیەکدا کەوتوو",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "53ccf7e061f0abca",
+    "url": "https://www.rudaw.net/sorani/categories/kurdistan/1880506/%D8%AF%DB%95%D9%86%DA%AF%DB%8C-%DA%86%D9%88%D8%A7%D8%B1-%D8%AA%DB%95%D9%82%DB%8C%D9%86%DB%95%D9%88%DB%95%DB%8C-%D8%A8%DB%95%D9%87%DB%8E%D8%B2-%D9%84%DB%95-%D9%87%DB%95%D9%88%D9%84%DB%8E%D8%B1-%D8%A8%DB%8C%D8%B3%D8%AA%D8%B1%D8%A7%D9%86",
+    "title": "دەنگی چوار تەقینەوەی بەهێز لە هەولێر بیستران",
+    "title_en": "دەنگی چوار تەقینەوەی بەهێز لە هەولێر بیستران",
+    "summary": "رووداو دیجیتاڵ  بەیانیی ئەمڕۆ شەممە، چەند جارێک هێرش کرایە سەر شاری هەولێر. سەرچاوەیەکی ئەمنی بە رووداوی گوت، دیار نییە هێرشەکان لە رێگەی مووشەکەوە بوون یان درۆن.  ئەمڕۆ شەممە، 2ـی کانوونی دووەمی 2027، سەرچاوەیەکی ئەمنی بە رووداوی گوت: \"بەیانیی ئەمڕۆ چەند جارێک مووشەک و درۆن لە ئاسمانی هەولێر بینران، بەڵام دیار نییە دەنگی ئەو چوار تەقینەوەیەی لە نزیک فڕۆکەخانەی نێودەوڵەتیی هەولێر بیستران، هێرشی مووشەکی بوون یان درۆنی.\"  سەبارەت بە زیانەکان، ئەو سەرچاوەیە گوتی، تاوەکو ئێستا زیانەکان نەزانراون و ه",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "9243e9b818f42c0d",
+    "url": "https://www.rudaw.net/sorani/categories/kurdistan/1880503/%D8%A8%DB%95%D8%B1%D9%BE%D8%B1%D8%B3%DB%8E%DA%A9%DB%8C-%D8%AD%DB%8C%D8%B2%D8%A8%DB%8C-%D8%AF%DB%8C%D9%85%D9%88%DA%A9%D8%B1%D8%A7%D8%AA%DB%8C-%DA%A9%D9%88%D8%B1%D8%AF%D8%B3%D8%AA%D8%A7%D9%86%DB%8C-%D8%A6%DB%8E%D8%B1%D8%A7%D9%86-%D8%A8%D8%A7%D8%B1%DB%95%DA%AF%D8%A7%DB%8C%DB%95%DA%A9%D9%85%D8%A7%D9%86-%D9%84%DB%95-%D8%AF%DB%86%DA%B5%DB%8C-%D8%A8%D8%A7%D9%84%DB%8C%D8%B3%D8%A7%D9%86-%DA%A9%D8%B1%D8%A7%DB%8C%DB%95-%D8%A6%D8%A7%D9%85%D8%A7%D9%86%D8%AC",
+    "title": "بەرپرسێکی حیزبی دیموکراتی کوردستانی ئێران: بارەگایەکمان لە دۆڵی بالیسان کرایە ئامانج",
+    "title_en": "بەرپرسێکی حیزبی دیموکراتی کوردستانی ئێران: بارەگایەکمان لە دۆڵی بالیسان کرایە ئامانج",
+    "summary": "رووداو دیجیتاڵ  بەرپرسی پەیوەندییەکانی حیزبی دیموکراتی کوردستانی ئێران لە هەولێر بە رووداوی راگەیاند، بە درۆنی بۆمبڕێژکراو هێرش کراوەتە سەر بارەگایەکیان لە دۆڵی باڵیسان ؛ ئاماژە بەوەش دەکات، بەهۆی ئەوەی پێشتر شوێنەکانیان چۆڵ کردوون، هێرشەکە هیچ زیانێکی گیانی نەبووە.  ئەمڕۆ شەممە، 2ـی کانوونی دووەمی 2027، ئامانج زیبایی، بەرپرسی پەیوەندییەکانی حیزبی دیموکراتی کوردستانی ئێران (حدکا) لە هەولێر بە رووداوی راگەیاند: \"کۆماری ئیسلامیی ئێران بە درۆنی جۆری حەدید هێرشی کردە سەر بارەگایەکمان لە دۆڵی بالیسان",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "7a0812e0e4bce66b",
+    "url": "https://www.rudaw.net/sorani/categories/iraq/1880499/%D8%AD%DB%95%D8%B4%D8%AF%DB%8C-%D8%B4%DB%95%D8%B9%D8%A8%DB%8C-%D8%AF%DB%95%DA%B5%DB%8E%D8%AA-%D8%A8%DB%95%D9%87%DB%86%DB%8C-%D9%87%DB%8E%D8%B1%D8%B4%DB%95%DA%A9%D8%A7%D9%86%DB%95%D9%88%DB%95-10-%DA%86%DB%95%DA%A9%D8%AF%D8%A7%D8%B1%DB%8C%D8%A7%D9%86-%DA%A9%D9%88%DA%98%D8%B1%D8%A7%D9%88%D9%86-%D9%88-10%D9%80%DB%8C-%D8%AF%DB%8C%DA%A9%DB%95%D8%B4-%D8%A8%D8%B1%DB%8C%D9%86%D8%AF%D8%A7%D8%B1%D9%86",
+    "title": "حەشدی شەعبی دەڵێت بەهۆی هێرشەکانەوە 10 چەکداریان کوژراون و 10ـی دیکەش بریندارن",
+    "title_en": "حەشدی شەعبی دەڵێت بەهۆی هێرشەکانەوە 10 چەکداریان کوژراون و 10ـی دیکەش بریندارن",
+    "summary": "رووداو دیجیتاڵ  دەستەی حەشدی شەعبی ئاماری سەرەتایی قوربانییان و زیانە مادییەکانی زنجیرەیەک هێرشی بۆ سەر پێگە سەربازییەکانی و چەند ناوچەیەکی مەدەنی لە پارێزگا جیاوازەکانی عێراق بڵاوکردەوە و رایگەیاند، بەهۆی هێرشەکانەوە 10 چەکداریان کوژراون و 10ـی دیکەش برینداربوون.  رۆژی شەممە، 2ـی کانوونی دووەمی 2027، دەستەی حەشدی شەعبی لە راگەیێندراوێکدا ئاماژەی بەوە کردووە، جگە لە زیانە گیانییەکان، ژمارەیەک لە بنکە و پێگە بەئامانجگیراوەکان زیانی مادییان بەرکەوتووە.  دەستەی حەشدی شەعبی سەبارەت بە کاریگەریی هێرش",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "2245d7f4790cb0a3",
+    "url": "https://www.rudaw.net/sorani/categories/iraq/1880498/%D9%87%DB%8E%D8%B1%D8%B4-%DA%A9%D8%B1%D8%A7%DB%8C%DB%95-%D8%B3%DB%95%D8%B1-%D9%BE%DB%8E%DA%AF%DB%95%DA%A9%D8%A7%D9%86%DB%8C-%D8%AD%DB%95%D8%B4%D8%AF%DB%8C-%D8%B4%DB%95%D8%B9%D8%A8%DB%8C-%D9%88-%D8%B3%D9%88%D9%BE%D8%A7-%D9%84%DB%95-5-%D9%BE%D8%A7%D8%B1%DB%8E%D8%B2%DA%AF%D8%A7%DB%8C-%D8%B9%DB%8E%D8%B1%D8%A7%D9%82",
+    "title": "هێرش کرایە سەر پێگەکانی حەشدی شەعبی و سوپا لە 5 پارێزگای عێراق",
+    "title_en": "هێرش کرایە سەر پێگەکانی حەشدی شەعبی و سوپا لە 5 پارێزگای عێراق",
+    "summary": "رووداو دیجیتاڵ  بەرەبەیانی ئەمڕۆ شەممە، زنجیرەیەک هێرش و بۆردوومانی ئاسمانی چەندین پێگەی حەشدی شەعبی و سوپای عێراقیان لە بەغدا، ئەنبار، واست، سەلاحەدین و کەربەلا کردە ئامانج و بەهۆیەوە ژمارەیەک چەکدار و سەرباز کوژران و بریندار بوون. سەرۆکی پەرلەمانی عێراقیش هێرشەکان بە پێشێلکردنی ئاشکرای سەروەریی عێراق ناودەبات.  ئەمڕۆ شەممە، 2ـی کانوونی دووەمی2026، دەستەی حەشدی شەعبی و شانەی راگەیاندنی ئەمنی لە نووسینگەی فەرماندەی گشتیی هێزە چەکدارەکانی عێراق، وردەکاریی هێرشەکانی بەرەبەیانی ئەمڕۆیان بڵاوکردەوە.",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "f4a6736459b65a14",
+    "url": "https://www.rudaw.net/sorani/categories/iraq/1880487/%D8%B1%D8%A7%DA%AF%DB%95%DB%8C%D8%A7%D9%86%D8%AF%D9%86%DB%8C-%D8%A6%DB%95%D9%85%D9%86%DB%8C%DB%8C-%D8%B9%DB%8E%D8%B1%D8%A7%D9%82-%D9%84%DB%95-%D8%B1%D9%88%D8%AA%D8%A8%DB%95-%D8%AF%D9%88%D9%88-%D8%B3%DB%95%D8%B1%D8%A8%D8%A7%D8%B2-%DA%A9%D9%88%DA%98%D8%B1%D8%A7%D9%86-%D9%88-%D8%B4%DB%95%D8%B4%DB%8C-%D8%AF%DB%8C%DA%A9%DB%95-%D8%A8%D8%B1%DB%8C%D9%86%D8%AF%D8%A7%D8%B1-%D8%A8%D9%88%D9%88%D9%86",
+    "title": "راگەیاندنی ئەمنیی عێراق: لە روتبە دوو سەرباز کوژران و شەشی دیکە بریندار بوون",
+    "title_en": "راگەیاندنی ئەمنیی عێراق: لە روتبە دوو سەرباز کوژران و شەشی دیکە بریندار بوون",
+    "summary": "رووداو دیجیتاڵ  راگەیاندنی ئەمنیی سەر بە نووسینگەی فەرماندەی گشتیی هێزە چەکدارەکانی عێراق رایگەیاند، بەرەبەیانی ئەمڕۆ شەممە لە ئەنجامی هێرشێکی ئاسمانیدا بۆ سەر بارەگایەکی سوپای عێراق لە قەزای روتبەی پارێزگای ئەنبار، دوو سەرباز کوژران و شەشی دیکەش بریندار بوون.  بەگوێرەی راگەیێندراوەکەی راگەیاندنی ئەمنیی نووسینگەی فەرماندەی گشتیی هێزە چەکدارەکانی عێراق، کە ئەمڕۆ شەممە، 2ـی کانوونی دووەمی 2027 بڵاوکراوەتەوە، کاژێر 03:50ـی بەرەبەیان هێرشێکی ئاسمانی کراوەتە سەر بارەگای سرییەی یەکەمی فەوجی دووی سەر ب",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "abb29b4ec14fcc91",
+    "url": "https://www.rudaw.net/sorani/categories/iraq/1880485/%D8%B9%DB%95%D9%84%DB%8C-%D8%B2%DB%95%DB%8C%D8%AF%DB%8C-%D8%B1%DB%8E%DA%AF%DB%95-%D9%86%D8%A7%D8%AF%DB%95%DB%8C%D9%86-%D8%AE%D8%A7%DA%A9%D9%85%D8%A7%D9%86-%D8%A8%D8%A8%DB%8E%D8%AA%DB%95-%DA%AF%DB%86%DA%95%DB%95%D9%BE%D8%A7%D9%86%DB%8C-%DB%8C%DB%95%DA%A9%D9%84%D8%A7%DA%A9%D8%B1%D8%AF%D9%86%DB%95%D9%88%DB%95%DB%8C-%D9%85%D9%84%D9%85%D9%84%D8%A7%D9%86%DB%8E%DA%A9%D8%A7%D9%86",
+    "title": "عەلی زەیدی: رێگە نادەین خاکمان ببێتە گۆڕەپانی یەکلاکردنەوەی ململانێکان",
+    "title_en": "عەلی زەیدی: رێگە نادەین خاکمان ببێتە گۆڕەپانی یەکلاکردنەوەی ململانێکان",
+    "summary": "رووداو دیجیتاڵ  سەرۆکوەزیران و فەرماندەی گشتیی هێزە چەکدارەکانی عێراق، بەرەبەیانی ئەمڕۆ شەممە 2ـی کانوونی دووەمی 2027، گەشتێکی مەیدانی ئەنجامدا بۆ بەدواداچوونی راستەوخۆی لێکەوتەکانی ئەو هێرشانەی کرانە سەر ژمارەیەک ناوچەی وڵات و بەهۆیانەوە ژمارەیەک کەس کوژران.  بەگوێرەی راگەیێندراوێکی نووسینگەی راگەیاندنی سەرۆکوەزیران، گەشتە مەیدانییەکەی عەلی فالح زەیدی ئەم وێستگانەی لەخۆگرتووە:  سەردانی نووسینگەی فەرماندەی گشتیی هێزە چەکدارەکان و ئاگاداربوون لە دوایین پێشهات و راپۆرتە ئەمنی و مەیدانییەکان. بەسەر",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "7f0c0f3534da708f",
+    "url": "https://www.rudaw.net/sorani/categories/middleeast/1880496/%D8%A8%DB%95%D8%B1%D9%BE%D8%B1%D8%B3%DB%8E%DA%A9%DB%8C-%D8%A6%DB%95%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D9%88%D8%B1%D8%AF%DB%95%DA%A9%D8%A7%D8%B1%DB%8C%DB%8C-%D9%87%DB%8E%D8%B1%D8%B4%DB%95%DA%A9%D8%A7%D9%86-%D8%A8%DB%86-%D8%B3%DB%95%D8%B1-%D8%A6%DB%8E%D8%B1%D8%A7%D9%86-%D8%A6%D8%A7%D8%B4%DA%A9%D8%B1%D8%A7-%D8%AF%DB%95%DA%A9%D8%A7%D8%AA",
+    "title": "بەرپرسێکی ئەمریکا وردەکاریی هێرشەکان بۆ سەر ئێران ئاشکرا دەکات",
+    "title_en": "بەرپرسێکی ئەمریکا وردەکاریی هێرشەکان بۆ سەر ئێران ئاشکرا دەکات",
+    "summary": "رووداو دیجیتاڵ  بەرپرسێکی باڵای ئەمریکا لە کۆنفرانسێکی رۆژنامەوانیی تەلەفۆنیدا وردەکاریی هێرشە سەربازییەکانی سەر ئێرانی ئاشکرا کرد و رایگەیاند، ئۆپەراسیۆنەکە بە هەماهەنگی لەگەڵ ئیسرائیل ئەنجام دەدرێت و ئامانج لێی لەناوبردنی توانا ئەتۆمی، کیمیایی، بایۆلۆجی و سەربازییەکانی تارانە.  دیار کوردە، بەرپرسی نووسینگەی رووداو لە واشنتن دەڵێ، بەرپرسێکی باڵای ئیدارەی ئەمریکا لە رێگەی پەیوەندییەکی تەلەفۆنییەوە بۆ رۆژنامەنووسان، پاساو و ئامانجەکانی ئۆپەراسیۆنی سەربازیی ئێستای دژی ئێرانی روون کردەوە و جەختی لە",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "35152bc3d0bea830",
+    "url": "https://www.rudaw.net/sorani/categories/sport/1880514/%D8%A8%DB%86-%D8%B4%D9%88%DB%8E%D9%86%DA%AF%D8%B1%D8%AA%D9%86%DB%95%D9%88%DB%95%DB%8C-%D8%A6%DB%8E%D9%86%D8%AF%D8%B1%DB%8C%DA%A9-%D9%85%DB%86%D8%B1%DB%8C%D9%86%DB%8C%DB%86-%D9%87%DB%8E%D8%B1%D8%B4%D8%A8%DB%95%D8%B1%DB%8E%DA%A9%DB%8C-%D8%AF%DA%B5%D8%AE%D9%88%D8%A7%D8%B2%DB%8C-%D8%AE%DB%86%DB%8C-%D8%AF%DB%95%D8%A8%D8%A7%D8%AA%DB%95-%D8%B1%DB%8C%D8%A7%D9%84-%D9%85%DB%95%D8%AF%D8%B1%DB%8C%D8%AF",
+    "title": "بۆ شوێنگرتنەوەی ئێندریک، مۆرینیۆ هێرشبەرێکی دڵخوازی خۆی دەباتە ریال مەدرید",
+    "title_en": "بۆ شوێنگرتنەوەی ئێندریک، مۆرینیۆ هێرشبەرێکی دڵخوازی خۆی دەباتە ریال مەدرید",
+    "summary": "رووداو دیجیتاڵ  میدیای ئیسپانیا ئاشکرایانکردووە، بۆ پڕکردنەوەی ئەو بۆشاییەی پێکانی ئێندریکی هێرشبەر، لە پێکهاتەی ریال مەدریددا دروستیدەکات ، جۆزێ مۆرینیۆ پەنا بۆ یەکێک لە یاریزانە دێرینەکانی خۆی دەبات.  ئێندریک پەنجەیەکی پێی شکاوە و بڕیارە نەشتەرگەری بکات و بەوەش تاوەکو کۆتایی وەرز ناگەڕێتەوە، جۆزێ مۆرینیۆش بۆ پڕکردنەوەی شوێنی ئەو، بڕیاریداوە هێرشبەرێکی پێشووی خۆی لە رۆما بباتە ریال مەدرید.  ئەگەرچی ئێندریک یەدەگ بوو و سووربوو لەسەرئەوەی لە یانەکە بڕوات، تاوەکو هەلی زیاتری یارییکردنی هەبێت، بەڵا",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "d24820bd61e0529b",
+    "url": "https://www.rudaw.net/sorani/categories/sport/1880447/%DA%AF%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7%DA%A9%D9%88%D9%88%D8%B1-%D8%A8%DB%95-%D8%AF%DB%8C%D8%A7%D9%84%DB%95-%D8%AF%DB%86%DA%95%D8%A7-%D9%88-%D8%AF%D9%88%D8%A7%DB%8C%DB%8C%D9%86-%DB%8C%D8%A7%D8%B1%DB%8C-%D9%82%DB%86%D9%86%D8%A7%D8%AE%DB%8C-%DB%8C%DB%95%DA%A9%DB%95%D9%85%DB%8C-%D8%A8%DB%95-%D8%B4%DA%A9%D8%B3%D8%AA-%D8%AA%DB%95%D9%88%D8%A7%D9%88%DA%A9%D8%B1%D8%AF",
+    "title": "گازی باکوور بە دیالە دۆڕا و دوایین یاری قۆناخی یەکەمی بە شکست تەواوکرد",
+    "title_en": "گازی باکوور بە دیالە دۆڕا و دوایین یاری قۆناخی یەکەمی بە شکست تەواوکرد",
+    "summary": " رووداو دیجیتاڵ  لە دوایین یاریی گەڕی 19ـی قۆناخی یەکەم، گازی باکوور میوانداری دیالەی کرد، بەڵام نەیتوانی سەرکەوتنی بەسەردا بەدەست بهێنێت.  لە سەرەتای یارییەکە دیالە زۆر بە باشی دەرکەوتن دوو گۆڵیان لە رێگای محەممەد خدر و واسع مەتەڕی لە خولەکەکانی 32 و 45 تۆمارکرد بەم ئەنجامە نیوەی یەکەم کۆتایی هات. لە سەرەتای نیوەی دووەم کوڕانی کەرکووک بۆ کەمکردنەوەی ئەنجامەکە هەوڵیاندا بەڵام زولفەقار یونس لە خولەکی 63ـدا گۆڵی سێیەمی تۆمارد کرد و یارییەکەی یەکلا کردەوە، دوای ئەو گۆڵە گازی باکوور لە خولەکی 70ـی ی",
+    "source": "rudaw-sorani",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "dfae5599b183d1e5",
+    "url": "https://www.rudaw.net/kurmanci/categories/iran/1308858/%C3%AAri%C5%9F%C3%AAn-li-fars-%C3%BB-%C3%AEsfehan%C3%AA-her%C3%AE-k%C3%AAm-14-ku%C5%9Ft%C3%AE-hene",
+    "title": "Êrişên li Fars û Îsfehanê: Herî kêm 14 kuştî hene",
+    "title_en": "Êrişên li Fars û Îsfehanê: Herî kêm 14 kuştî hene",
+    "summary": "Hewlêr (Rûdaw) - Di pêleke nû ya êrişên Amerîka û Îsraîlê yên li parêzgehên Fars û Îsfehanê yên Îranê de, herî kêm 14 kes hatin kuştin û zêdetirî 20 kesî jî birîndar bûn. Medyaya fermî ya Îranê ragihand ku di êrişên Amerîka û Îsraîlê yên li parêzgeha Farsê ya li başûrê Îranê de, herî kêm 13 kes hatine kuştin û zêdetirî 20 kesî birîndar bûne. Ajansa Nûçeyan a ÎRNAyê li ser zarê Alîkarê Parêzgarê Farsê Ehmed Ehmedîzade ragihand: \"Dijminê tawankar ê Amerîkî û Siyonîst destdirêjiyên xwe yên li ser h",
+    "source": "rudaw-kurmanci",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "f1651549ae1ab26c",
+    "url": "https://www.rudaw.net/kurmanci/categories/iraq/1308857/%C3%AAri%C5%9F%C3%AE-baregeh%C3%AAn-he%C5%9Fd%C3%AE-%C5%9Febiy%C3%AA-hat-kirin-10-ku%C5%9Ft%C3%AE-%C3%BB-10-bir%C3%AEndar",
+    "title": "Êrişî baregehên Heşdî Şebiyê hat kirin: 10 kuştî û 10 birîndar",
+    "title_en": "Êrişî baregehên Heşdî Şebiyê hat kirin: 10 kuştî û 10 birîndar",
+    "summary": "Hewlêr (Rûdaw) - Heşdî Şebiyê amarên destpêkê yên rêzeêrişan eşkere kirin ku li çend parêzgehên cuda yên Îraqê baregehên wan ên leşkerî kirine armanc. Desteya Heşdî Şebiyê ragihand ku di encama êrişan de 10 çekdarên wan hatine kuştin û 10 çekdar jî birîndar bûne. Desteya Heşdî Şebiyê daxuyaniyek belav kir. Li gorî daxuyaniyê, ji bilî zererên canî, zerereke zêde ya madî jî gihîştiye hejmarek baregeh û pêgehên ku hatine armanckirin. Desteya Heşdî Şebiyê li ser bandora wan êrişan got: \"Ev destdirêj",
+    "source": "rudaw-kurmanci",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "9c0e1a842407eba3",
+    "url": "https://www.rudaw.net/kurmanci/categories/kurdistan/1308856/pdk%C3%AE-%C3%AEran%C3%AA-bi-dronek%C3%AA-%C3%AAri%C5%9F%C3%AE-baregeheke-me-kir",
+    "title": "PDKÎ: Îranê bi dronekê êrişî baregeheke me kir",
+    "title_en": "PDKÎ: Îranê bi dronekê êrişî baregeheke me kir",
+    "summary": "Hewlêr (Rûdaw) - Berpirsê Pêwendiyan ê PDKÎyê yê Hewlêrê ji Rûdawê re ragihand ku bi droneke bombebarkirî êrişî baregeheke wan a li Geliyê Balîsanê hatiye kirin. Wî amaje bi wê yekê kir ku wan berê ew der vala kiribû û ji ber vê yekê jî di êrişê de ti zererên canî çênebûne. Berpirsê Pêwendiyan ê Partiya Demokrat a Kurdistanê-Îran (PDKÎ) yê Hewlêrê Amanc Zîbayî ji Rûdawê re got: \"Komara Îslamî ya Îranê bi droneke cureya Hedîdê êrişî baregeha me ya li Geliyê Balîsanê kir.\" Amanc Zîbayî amaje pê ki",
+    "source": "rudaw-kurmanci",
+    "category": "security",
+    "sentiment": "negative",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "2f1eec0c59e3990d",
+    "url": "https://www.rudaw.net/kurmanci/categories/kurdistan/1308855/%C3%AAri%C5%9F%C3%AE-hewl%C3%AAr%C3%AA-kirin-deng%C3%AA-teq%C3%AEnan-hat-bih%C3%AEstin",
+    "title": "Êrişî Hewlêrê kirin: Dengê teqînan hat bihîstin",
+    "title_en": "Êrişî Hewlêrê kirin: Dengê teqînan hat bihîstin",
+    "summary": "Hewlêr (Rûdaw) - Li Hewlêrê rêzeêrişan pêk hat û Balafirgeha Navneteweyî ya Hewlêrê bû armanc. Hevdem li ser Cadeya 100 Metrî parçeyên mûşekekê li otomobîlekê ketin. Heta niha 4 caran êrişî Balafirgeha Navneteweyî ya Hewlêrê hatiye kirin. Piştî êrişê dûxaneke reş a mezin asmanê bajêr girt. Her wiha li ser Cadeya 100 Metrî ya Hewlêrê parçeyên mûşekekê li otomobîlekê ketin û zerer gihandin cadeyê jî lê heta niha hemû zerer bi zelalî nehatine zanîn. Şofêrê yek ji wan otomobîlan ji Nûçegihanê Rûdawê",
+    "source": "rudaw-kurmanci",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "9915262fd614fd1f",
+    "url": "https://www.rudaw.net/kurmanci/categories/ran/1308858",
+    "title": "Êrişên li Fars û Îsfehanê: Herî kêm 14 kuştî hene",
+    "title_en": "Êrişên li Fars û Îsfehanê: Herî kêm 14 kuştî hene",
+    "summary": "Hewlêr (Rûdaw) - Di pêleke nû ya êrişên Amerîka û Îsraîlê yên li parêzgehên Fars û Îsfehanê yên Îranê de, herî kêm 14 kes hatin kuştin û zêdetirî 20 kesî jî birîndar bûn. Medyaya fermî ya Îranê ragihand ku di êrişên Amerîka û Îsraîlê yên li parêzgeha Farsê ya li başûrê Îranê de, herî kêm 13 kes hatine kuştin û zêdetirî 20 kesî birîndar bûne. Ajansa Nûçeyan a ÎRNAyê li ser zarê Alîkarê Parêzgarê Farsê Ehmed Ehmedîzade ragihand: \"Dijminê tawankar ê Amerîkî û Siyonîst destdirêjiyên xwe yên li ser h",
+    "source": "rudaw-kurmanci",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "4c4a9a7aafc2c3fb",
+    "url": "https://www.rudaw.net/kurmanci/categories/raq/1308857",
+    "title": "Êrişî baregehên Heşdî Şebiyê hat kirin: 10 kuştî û 10 birîndar",
+    "title_en": "Êrişî baregehên Heşdî Şebiyê hat kirin: 10 kuştî û 10 birîndar",
+    "summary": "Hewlêr (Rûdaw) - Heşdî Şebiyê amarên destpêkê yên rêzeêrişan eşkere kirin ku li çend parêzgehên cuda yên Îraqê baregehên wan ên leşkerî kirine armanc. Desteya Heşdî Şebiyê ragihand ku di encama êrişan de 10 çekdarên wan hatine kuştin û 10 çekdar jî birîndar bûne. Desteya Heşdî Şebiyê daxuyaniyek belav kir. Li gorî daxuyaniyê, ji bilî zererên canî, zerereke zêde ya madî jî gihîştiye hejmarek baregeh û pêgehên ku hatine armanckirin. Desteya Heşdî Şebiyê li ser bandora wan êrişan got: \"Ev destdirêj",
+    "source": "rudaw-kurmanci",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "eee96fac5b974b00",
+    "url": "https://www.rudaw.net/kurmanci/categories/kurdistan/1308856",
+    "title": "PDKÎ: Îranê bi dronekê êrişî baregeheke me kir",
+    "title_en": "PDKÎ: Îranê bi dronekê êrişî baregeheke me kir",
+    "summary": "Hewlêr (Rûdaw) - Berpirsê Pêwendiyan ê PDKÎyê yê Hewlêrê ji Rûdawê re ragihand ku bi droneke bombebarkirî êrişî baregeheke wan a li Geliyê Balîsanê hatiye kirin. Wî amaje bi wê yekê kir ku wan berê ew der vala kiribû û ji ber vê yekê jî di êrişê de ti zererên canî çênebûne. Berpirsê Pêwendiyan ê Partiya Demokrat a Kurdistanê-Îran (PDKÎ) yê Hewlêrê Amanc Zîbayî ji Rûdawê re got: \"Komara Îslamî ya Îranê bi droneke cureya Hedîdê êrişî baregeha me ya li Geliyê Balîsanê kir.\" Amanc Zîbayî amaje pê ki",
+    "source": "rudaw-kurmanci",
+    "category": "security",
+    "sentiment": "negative",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "1416612d8519967c",
+    "url": "https://www.rudaw.net/kurmanci/categories/kurdistan/1308855",
+    "title": "Êrişî Hewlêrê kirin: Dengê teqînan hat bihîstin",
+    "title_en": "Êrişî Hewlêrê kirin: Dengê teqînan hat bihîstin",
+    "summary": "Hewlêr (Rûdaw) - Li Hewlêrê rêzeêrişan pêk hat û Balafirgeha Navneteweyî ya Hewlêrê bû armanc. Hevdem li ser Cadeya 100 Metrî parçeyên mûşekekê li otomobîlekê ketin. Heta niha 4 caran êrişî Balafirgeha Navneteweyî ya Hewlêrê hatiye kirin. Piştî êrişê dûxaneke reş a mezin asmanê bajêr girt. Her wiha li ser Cadeya 100 Metrî ya Hewlêrê parçeyên mûşekekê li otomobîlekê ketin û zerer gihandin cadeyê jî lê heta niha hemû zerer bi zelalî nehatine zanîn. Şofêrê yek ji wan otomobîlan ji Nûçegihanê Rûdawê",
+    "source": "rudaw-kurmanci",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "e1f04250b936b2f5",
+    "url": "https://www.rudaw.net/kurmanci/categories/ran/1308854",
+    "title": "Îranê gef li Amerîka û Îsraîlê xwarin: ‘Em dê derbeke mezin lê bidin’",
+    "title_en": "Îranê gef li Amerîka û Îsraîlê xwarin: ‘Em dê derbeke mezin lê bidin’",
+    "summary": "Hewlêr (Rûdaw) - Mihemed Baqir Qalîbaf gefê li Amerîka, Îsraîl û hevpeymanên wan dixwe û dibêje: \"Em dê tola xwîna pak a birayên xwe hilînin.\" Serokê Parlamentoya Îranê Mihemed Baqir Qalîbaf li ser hesabê xwe yê tora civakî ya Xê peyamek belav kir. Qalîbaf di peyama xwe de got: \"Em dê bi awayekî bêsînor û bibandor derbeke wêranker li dijminên sûcdar û hevpeymanên wan ên li herêmê û derveyî herêmê bixin û em dê tola xwîna pak a birayên xwe hilînin.\" Qalîbaf di beşeke din a peyama xwe de bal kişan",
+    "source": "rudaw-kurmanci",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "ca959ac0bb20edbc",
+    "url": "https://www.rudaw.net/kurmanci/categories/rojhilata-navn/1308853",
+    "title": "Amerîkayê armancên êrişên li Îranê eşkere kirin: Operasyon bi hevahengiya Îsraîlê tê meşandin",
+    "title_en": "Amerîkayê armancên êrişên li Îranê eşkere kirin: Operasyon bi hevahengiya Îsraîlê tê meşandin",
+    "summary": "Hewlêr (Rûdaw) - Berpirsekî payebilind ê Amerîkayê di konferanseke rojnamegeriyê ya bi rêya telefonê de hûrgiliyên êrişên leşkerî yên li ser Îranê eşkere kirin. Wî berpirsî ragihand ku operasyon bi hevahengiya Îsraîlê tê lidarxistin. Armanc ew e ku hemû şiyanên atomî, kîmyayî, biyolojîk û leşkerî yên Îranê ji holê bên rakirin. Berpirsê Ofîsa Rûdawê ya Washingtonê Diyar Kurde da zanîn ku berpirsekî payebilind ê birêvebiriya Amerîkayê bi rêya pêwendiyeke telefonî ji bo rojnamegeran hincet û armanc",
+    "source": "rudaw-kurmanci",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "2e17890f23cea69e",
+    "url": "https://www.rudaw.net/kurmanci/categories/rojhilata-navn/1308852",
+    "title": "Donald Trump: Êrişên me yên li Îranê bi dawî nebûne",
+    "title_en": "Donald Trump: Êrişên me yên li Îranê bi dawî nebûne",
+    "summary": "Hewlêr (Rûdaw) - Donald Trump ragihand ku operasyon û êrişên wan ên li Îranê bi dawî nebûne. Serokê Amerîkayê Donald Trump tekez kir ku çi qas mesref jê re biçe jî ev êriş dê ji bo demeke dirêj berdewam bikin. Trump ji medyaya welatê xwe re axivî û diyar kir ku di van êrişan de mûşekên Tomahawk û balafirên B-1 û B-2 hatine bikaranîn. Donald Trump her wiha ragihand ku îhtimal heye ew êrişî Çiyayê Qulingê jî bikin. Li aliyê din, berpirsên Amerîka û Îsraîlê ragihand ku artêşên her du welatan bi tun",
+    "source": "rudaw-kurmanci",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "73dab711ffb07b28",
+    "url": "https://www.rudaw.net/kurmanci/categories/iran/1308854",
+    "title": "Îranê gef li Amerîka û Îsraîlê xwarin: ‘Em dê derbeke mezin lê bidin’",
+    "title_en": "Îranê gef li Amerîka û Îsraîlê xwarin: ‘Em dê derbeke mezin lê bidin’",
+    "summary": "Hewlêr (Rûdaw) - Mihemed Baqir Qalîbaf gefê li Amerîka, Îsraîl û hevpeymanên wan dixwe û dibêje: \"Em dê tola xwîna pak a birayên xwe hilînin.\" Serokê Parlamentoya Îranê Mihemed Baqir Qalîbaf li ser hesabê xwe yê tora civakî ya Xê peyamek belav kir. Qalîbaf di peyama xwe de got: \"Em dê bi awayekî bêsînor û bibandor derbeke wêranker li dijminên sûcdar û hevpeymanên wan ên li herêmê û derveyî herêmê bixin û em dê tola xwîna pak a birayên xwe hilînin.\" Qalîbaf di beşeke din a peyama xwe de bal kişan",
+    "source": "rudaw-kurmanci",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "b6c2132e6cc1ae38",
+    "url": "https://www.rudaw.net/kurmanci/categories/middleeast/1308853",
+    "title": "Amerîkayê armancên êrişên li Îranê eşkere kirin: Operasyon bi hevahengiya Îsraîlê tê meşandin",
+    "title_en": "Amerîkayê armancên êrişên li Îranê eşkere kirin: Operasyon bi hevahengiya Îsraîlê tê meşandin",
+    "summary": "Hewlêr (Rûdaw) - Berpirsekî payebilind ê Amerîkayê di konferanseke rojnamegeriyê ya bi rêya telefonê de hûrgiliyên êrişên leşkerî yên li ser Îranê eşkere kirin. Wî berpirsî ragihand ku operasyon bi hevahengiya Îsraîlê tê lidarxistin. Armanc ew e ku hemû şiyanên atomî, kîmyayî, biyolojîk û leşkerî yên Îranê ji holê bên rakirin. Berpirsê Ofîsa Rûdawê ya Washingtonê Diyar Kurde da zanîn ku berpirsekî payebilind ê birêvebiriya Amerîkayê bi rêya pêwendiyeke telefonî ji bo rojnamegeran hincet û armanc",
+    "source": "rudaw-kurmanci",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "eb47960c3b4e8ecb",
+    "url": "https://www.rudaw.net/kurmanci/categories/middleeast/1308852",
+    "title": "Donald Trump: Êrişên me yên li Îranê bi dawî nebûne",
+    "title_en": "Donald Trump: Êrişên me yên li Îranê bi dawî nebûne",
+    "summary": "Hewlêr (Rûdaw) - Donald Trump ragihand ku operasyon û êrişên wan ên li Îranê bi dawî nebûne. Serokê Amerîkayê Donald Trump tekez kir ku çi qas mesref jê re biçe jî ev êriş dê ji bo demeke dirêj berdewam bikin. Trump ji medyaya welatê xwe re axivî û diyar kir ku di van êrişan de mûşekên Tomahawk û balafirên B-1 û B-2 hatine bikaranîn. Donald Trump her wiha ragihand ku îhtimal heye ew êrişî Çiyayê Qulingê jî bikin. Li aliyê din, berpirsên Amerîka û Îsraîlê ragihand ku artêşên her du welatan bi tun",
+    "source": "rudaw-kurmanci",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "3fc748ad3d0600ef",
+    "url": "https://www.rudaw.net/kurmanci/categories/iraq/1308851",
+    "title": "3 serkirdeyên DAIŞê birin Îraqê: Kesê ku Pêşmergeyên dîl şehîd xistibûn jî di nav de ye",
+    "title_en": "3 serkirdeyên DAIŞê birin Îraqê: Kesê ku Pêşmergeyên dîl şehîd xistibûn jî di nav de ye",
+    "summary": "Hewlêr (Rûdaw) - Dezgeha Îstixbarata Niştimanî ya Îraqê ragihand ku di encama operasyoneke îstixbaratî de û bi çavdêriya desthilata dadgeriyê, 3 serkirdeyên metirsîdar ên DAIŞê ji derveyî welêt birine Îraqê. Hat diyarkirin ku yek ji wan serkirdeyan serperiştiya şehîdxistina Pêşmergeyên dîl ên li Hewîceyê kiriye. Dezgeha Îstixbarata Niştimanî ya Îraqê di daxuyaniyekê de da zanîn ku tîmên wan di bin çavdêriya dadgerê Dadgeha Lêkolînê ya Yekem a Kerxê de xebitîne. Tîman piştî çavdêriyeke li çend we",
+    "source": "rudaw-kurmanci",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "994b284090b7fdc2",
+    "url": "https://www.rudaw.net/kurmanci/categories/middleeast/1308849",
+    "title": "Amerîka û Îsraîl li ser Îranê gotûbêjan dikin: Şerekî nû li ber derî ye?",
+    "title_en": "Amerîka û Îsraîl li ser Îranê gotûbêjan dikin: Şerekî nû li ber derî ye?",
+    "summary": "Hewlêr (Rûdaw) - Serokê Amerîkayê Donald Trump roja pêncşemê pêwendiyeke telefonî bi Serokwezîrê Îsraîlê Gadi Eisenkot re pêk anî û wan mijara Îranê gotûbêj kir. Ev pêwendî di demekê de ye ku gotûbêjên di navbera Trump û şêwirmendên wî de yên li ser destpêkirina operasyonên leşkerî yên li dijî Îranê zêde bûne. Li gorî agahiyên çend çavkaniyan ên ji bo medyaya Amerîkayê, heger Trump biryara êrişê bide, tê çaverêkirin ku Îsraîl jî beşdarî van êrişan bibe. Rayedarekî Amerîkayî li ser vê mijarê ji m",
+    "source": "rudaw-kurmanci",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "4e0cac25f266d9ae",
+    "url": "https://www.rudaw.net/kurmanci/categories/culture/1308841/mehmet-af%C5%9Far-stran%C3%AAn-botan%C3%AA-bi-kod%C3%AAn-qr%C3%AA-tomar-kirin",
+    "title": "Mehmet Afşar stranên Botanê bi kodên QRê tomar kirin",
+    "title_en": "Mehmet Afşar stranên Botanê bi kodên QRê tomar kirin",
+    "summary": "Amed (Rûdaw) - Muzîkjen û berhevkar Mehmet Afşar gund bi gund geriya û bi sedan stranên Kurdî tomar kirin. Mehmet Afşar li ser van stranan 2 pirtûk nivîsandin û tenê ji herêma Botanê 115 stran di pirtûkekê de bi cih kirin. Mehmet Afşar ew stran tenê bi gotin û notayan tomar nekirine, di heman demê de di binê her stranê de kodeke QRê jî bi cih kiriye. Her kesê ku bixwaze awaz û meqama wê stranê bizanibe, bi telefona xwe dikare koda QRê bixwîne û xwe bigihîne deng û awazê resen ê wê stranê. Bi vî ",
+    "source": "rudaw-kurmanci",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "415e73c8ccbafa48",
+    "url": "https://www.rudaw.net/kurmanci/categories/middleeast/1308843/di-xwen%C3%AE%C5%9Fandan%C3%AAn-beyr%C3%BBt%C3%AA-de-bombe-av%C3%AAtin-le%C5%9Fkeran",
+    "title": "Di xwenîşandanên Beyrûtê de bombe avêtin leşkeran",
+    "title_en": "Di xwenîşandanên Beyrûtê de bombe avêtin leşkeran",
+    "summary": "Hewlêr (Rûdaw) - Li Beyrûta paytexta Libnanê di xwenîşandanên alîgirên Hizbulahê de 24 leşker birîndar bûn ku rewşa 2yan ji wan giran e. Piştî vê bûyerê Artêşa Libnanê hişyarî da xwenîşanderan û ragihand ku ew dê bersiva \"êrişan\" bide. Di xwenîşandanên dawî yên alîgirên Hizbulahê de zêdetirî 20 leşkerî birîndar bûn. Li ser vê yekê Artêşa Libnanê daxuyaniyeke tund belav kir. Artêşê hişyarî da xwenîşanderan ku xwenîşandanan berdewam nekin û ragihand ku êrişên li ser hêzên ewlehiyê dê bêbersiv nemî",
+    "source": "rudaw-kurmanci",
+    "category": "security",
+    "sentiment": "negative",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "0cc03808cd150d71",
+    "url": "https://www.rudaw.net/kurmanci/categories/middleeast/1308842/h%C3%AAza-a%C5%9Ft%C3%AEpar%C3%AAz-a-netewey%C3%AAn-yekb%C3%BBy%C3%AE-ji-libnan%C3%AA-vediki%C5%9Fe",
+    "title": "Hêza Aştîparêz a Neteweyên Yekbûyî ji Libnanê vedikişe",
+    "title_en": "Hêza Aştîparêz a Neteweyên Yekbûyî ji Libnanê vedikişe",
+    "summary": "Hewlêr (Rûdaw) - Hêza Aştîparêz a Neteweyên Yekbûyî ya li Libnanê (UNIFIL) ragihand ku wê dest bi vekişîna ji başûrê Libnanê kiriye. Li gorî daxuyaniyê, vekişîn dê qonax bi qonax be û biryar e heta dawiya îsal bi dawî bibe. UNIFILê îro (1ê Kanûna Paşîn) li ser hesabê xwe yê Xê daxuyaniyek belav kir û got: \"Piştî ku erkê UNIFILê doh (31ê Kanûna Pêşîn a 2026an) bi dawî hat, îro pêvajoya kêmkirina hêzan û vekişîneke ewle û rêkûpêk dest pê kir. Biryar e ev pêvajo heta dawiya sala 2027an bi dawî bibe",
+    "source": "rudaw-kurmanci",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
+    "id": "c7ad5b0e72ac3eae",
+    "url": "https://www.rudaw.net/kurmanci/categories/kurdistan/1308827/%C5%9Feva-sersal%C3%AA-li-kerk%C3%BBk%C3%AA-xw%C3%AEn-rijiya-2-kes-hatin-ku%C5%9Ftin",
+    "title": "Şeva sersalê li Kerkûkê xwîn rijiya: 2 kes hatin kuştin",
+    "title_en": "Şeva sersalê li Kerkûkê xwîn rijiya: 2 kes hatin kuştin",
+    "summary": "Hewlêr (Rûdaw) - Li bajarê Kerkûkê şeva sersalê di du bûyerên cuda yên bi çekan de 2 kes mirin û 4 kes jî birîndar bûn. Polîsan gumanbarê bûyerekê desteser kir. Berdevkê Polîsê Kerkûkê Eqîd Amir Şiwanî ji Rûdawê re ragihand ku bûyera yekem li Taxa Wehdeyê ya bajêr qewimiye. Şiwanî li ser bûyerê ev agahî dan: “Li Taxa Wehdeyê di navbera çend pismaman de nîqaş derket. Piştî nîqaşê, yekî ji wan bi çekê teqe kir, du pismamên xwe kuştin û du kes jî birîndar kirin.” Şiwanî da zanîn ku êrişkar piştî bû",
+    "source": "rudaw-kurmanci",
+    "category": "general",
+    "sentiment": "neutral",
+    "entities": [],
+    "breaking": 1,
+    "timestamp": "",
+    "location": {
+      "name": "Erbil",
+      "lat": 36.1912,
+      "lng": 44.0092
+    }
+  },
+  {
     "id": "47e4df5eeb84d527",
     "url": "https://www.rudaw.net/english/middleeast/iraq/110520264",
     "title": "Iraq affirms no ‘unauthorized’ bases, forces present in southern desert",
